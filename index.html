@@ -843,11 +843,13 @@ for(const a of remainCands){
   }
 }
 
-/* 5. 柱クラスターが8組以上あればそれを優先し、山が低くて8組に満たない場合は全体インライア(best.u)を使って1→2枚目も自動合成する */
+/* 5. 全体姿勢(Hs)は広域の全体インライア(uClean)で反り・傾きブレを抑え、局所ワープ・シーム用(pts)は高密度な波紋クラスターを使うハイブリッド方式 */
 const uClean=best.u.filter(p=>!p.cr);
 const finalList=fullCluster.length>=8?fullCluster:(uClean.length>fullCluster.length?uClean:fullCluster);
-if(finalList.length>=4){const fFin=fitSim2(finalList);if(fFin)tr=fFin}
-const Hs=[tr.co*kB/kA,-tr.si*kB/kA,tr.tx/kA,tr.si*kB/kA,tr.co*kB/kA,tr.ty/kA,0,0,1];
+/* 全体行列 Hs は広域全体RANSACの変換(trGlobal)を優先して累積回転(反り)を防止 */
+const trGlobal=uClean.length>=4?(fitSim2(uClean)||tr):tr;
+const Hs=[trGlobal.co*kB/kA,-trGlobal.si*kB/kA,trGlobal.tx/kA,trGlobal.si*kB/kA,trGlobal.co*kB/kA,trGlobal.ty/kA,0,0,1];
+/* 局所ワープ(makePF)とシーム生成に引き継ぐ点群 pts は、シーム直上の精密な波紋クラスター(finalList)をそのまま渡す */
 const pts=finalList.map(p=>[p.a.x/kA,p.a.y/kA,p.b.x/kB,p.b.y/kB]);
 let silD=silScore(SA,SB,tr.co,tr.si,tr.tx,tr.ty).d;
 if(SA.cs.length>=8&&SB.cs.length>=8){
