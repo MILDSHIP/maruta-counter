@@ -35,13 +35,13 @@ h1{font-weight:900;font-size:clamp(28px,6vw,46px);line-height:1.2;margin:0 0 8px
 #log{margin:0;padding:0;list-style:none;font-size:14px}
 #log li{padding:6px 0;border-top:1px solid var(--line)}
 .ng{color:#c2410c}
-#res{margin-top:24px}#big{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border:2px solid var(--acc);border-radius:6px;padding:8px 16px;margin:12px 0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}#bn{font-size:clamp(44px,10vw,72px);font-weight:900;line-height:1;color:var(--acc)}.bu{font-size:22px;font-weight:700}#bm{font-size:15px}#cw{position:relative;overflow:hidden;margin-top:12px;height:min(68vh,640px);border:1px solid var(--line);background:rgba(128,128,128,.15);touch-action:none;user-select:none}#cw canvas{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;display:block;cursor:crosshair}.zb{position:absolute;right:8px;top:8px;z-index:3;display:flex;gap:4px}.zb button{min-width:38px;height:34px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px;cursor:pointer;font:700 14px inherit;font-family:inherit}#cnt h2,#sv h2{margin:40px 0 8px}.pr{display:grid;grid-template-columns:2em 1fr auto auto auto;gap:12px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}.pb button{height:30px;min-width:34px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:3px;cursor:pointer;margin-left:4px}#res.full{overflow-x:auto}#res.full img{max-width:none}.opt{margin:8px 0 16px;color:var(--mute);font-size:14px}.opt input{width:64px;font:inherit;padding:4px 6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:3px}
+#res{margin-top:24px}#big{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border:2px solid var(--acc);border-radius:6px;padding:8px 16px;margin:12px 0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}#bn{font-size:clamp(44px,10vw,72px);font-weight:900;line-height:1;color:var(--acc)}.bu{font-size:22px;font-weight:700}#bm{font-size:15px}#cw{position:relative;overflow:hidden;margin-top:12px;height:min(68vh,640px);border:1px solid var(--line);background:rgba(128,128,128,.15);touch-action:none;user-select:none}#cw canvas{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;display:block;cursor:crosshair}.zb{position:absolute;right:8px;top:8px;z-index:3;display:flex;gap:6px}.zb button{min-width:42px;height:38px;padding:0 8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer;font:700 15px inherit;font-family:inherit;box-shadow:0 2px 6px rgba(0,0,0,.18)}#cnt h2,#sv h2{margin:40px 0 8px}.pr{display:grid;grid-template-columns:2em 1fr auto auto auto;gap:12px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}.pb button{height:30px;min-width:34px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:3px;cursor:pointer;margin-left:4px}#res.full{overflow-x:auto}#res.full img{max-width:none}.opt{margin:8px 0 16px;color:var(--mute);font-size:14px}.opt input{width:64px;font:inherit;padding:4px 6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:3px}
 #res img{max-width:100%;display:block;background:var(--panel);border:1px solid var(--line)}
 .note{font-size:13px;color:var(--mute);margin-top:32px;max-width:44em}
 @media (prefers-reduced-motion:no-preference){.go{transition:filter .15s}.go:hover:not(:disabled){filter:brightness(1.1)}}
 .nb{position:absolute;left:10px;top:10px;background:var(--acc);color:var(--accink);font:700 13px/1 inherit;font-family:inherit;padding:4px 7px;border-radius:3px}
 input,select,textarea{font-size:16px}html{-webkit-text-size-adjust:100%}
-@media (pointer:coarse){.go,select,input[type=number],input[type=text],.pb button,.zb button,.it button{min-height:44px}.zb button{min-width:44px}.nb{font-size:14px}#cw{height:min(58vh,560px)}main{padding:20px 14px 56px}}
+@media (pointer:coarse){.go,select,input[type=number],input[type=text],.pb button,.zb button,.it button{min-height:46px}.zb button{min-width:48px;font-size:17px;padding:0 10px}#mbar{max-width:calc(100% - 245px);gap:8px}#mbar select,#mbar button{min-height:46px;font-size:15px;padding:8px 12px}.nb{font-size:14px}#cw{height:min(64vh,600px)}main{padding:20px 14px 56px}}
 .step{border-top:1px solid var(--line);margin-top:30px;padding-top:4px}
 .step h2,#cnt h2,#sv h2{display:flex;align-items:center;gap:10px;font-size:22px;margin:18px 0 8px}
 .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--accink);font:900 16px/1 inherit;font-family:inherit}
@@ -49,8 +49,19 @@ input,select,textarea{font-size:16px}html{-webkit-text-size-adjust:100%}
 details.adv{margin:14px 0;border:1px solid var(--line);border-radius:6px;padding:0 12px;background:var(--panel)}
 details.adv>summary,#guide>summary{cursor:pointer;padding:10px 0;font-weight:700}
 details.adv[open]{padding-bottom:8px}
-#guide{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:0 14px;margin:0 0 8px}
-#guide .gd{padding-bottom:10px;font-size:15px}.gd ol,.gd ul{padding-left:1.3em;margin:6px 0}.gt{font-weight:700;margin:12px 0 2px}
+#guide{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 16px;margin:0 0 12px}
+#guide .gd{padding-bottom:16px;font-size:14.5px}.gt{font-weight:900;font-size:16px;margin:18px 0 8px;display:flex;align-items:center;gap:6px}
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:8px 0}
+.gcard{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.gcard .gb{display:inline-block;background:var(--acc);color:var(--accink);font-weight:900;font-size:12px;padding:2px 8px;border-radius:99px;margin-bottom:4px}
+.gcard p{margin:4px 0 0;font-size:13.5px;color:var(--mute);line-height:1.55}
+.gsteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:8px;margin:8px 0;counter-reset:gs}
+.gstep{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;position:relative}
+.gstep::before{counter-increment:gs;content:counter(gs);display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--acc);color:var(--accink);font-weight:900;font-size:12px;margin-right:6px}
+.gstep b{font-size:14.5px}.gstep p{margin:5px 0 0;font-size:13px;color:var(--mute);line-height:1.5}
+.gtips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:8px 0}
+.gtip{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:8px 12px;background:var(--panel)}
+.gtip b{display:block;font-size:14px;margin-bottom:2px}.gtip span{font-size:13px;color:var(--mute);line-height:1.5;display:block}
 .sr{margin:6px 0;padding-top:6px;border-top:1px solid var(--line)}.sr:first-of-type{border-top:0}.sr .sl{display:inline-block;min-width:8.5em;font-weight:700}.sr .ss{color:var(--acc);font-weight:700;margin-left:6px}.sr .slog{font-size:13px;color:var(--mute);margin:3px 0 2px}.sr .slog.ng{color:#c2410c;font-weight:700}.sr details.nm{margin:2px 0 4px 0;font-size:14px;color:var(--mute)}.sr details.nm summary{cursor:pointer}
 #actrow{margin:6px 0}#bd{font-weight:700}
 .ogd{margin:8px 0 12px}.ogd>summary{cursor:pointer;font-weight:700;padding:4px 0}
@@ -69,8 +80,8 @@ details.adv[open]{padding-bottom:8px}
 
 [hidden]{display:none!important}
 #cwrap{position:relative}
-#mbar{position:absolute;left:8px;top:20px;z-index:8;display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:calc(100% - 190px)}
-#mbar select,#mbar button{font:inherit;font-size:13px;padding:3px 8px;border:1px solid var(--acc);border-radius:4px;background:var(--panel);color:var(--ink);cursor:pointer}
+#mbar{position:absolute;left:8px;top:8px;z-index:8;display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:calc(100% - 210px)}
+#mbar select,#mbar button{font:inherit;font-weight:700;font-size:14px;min-height:38px;padding:6px 12px;border:1.5px solid var(--acc);border-radius:6px;background:var(--panel);color:var(--ink);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.18)}
 #mcm{background:var(--panel);border:1px solid var(--acc);border-radius:4px;padding:2px 6px;font-size:13px;color:var(--ink)}#mcm input{width:70px;font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:3px;padding:2px 4px}
 #mdt{position:absolute;left:8px;bottom:8px;z-index:8;display:none;max-width:calc(100% - 16px);background:var(--acc);color:var(--accink,#fff);border-radius:4px;padding:3px 8px;font-size:13px;pointer-events:none}#mdt.on{display:block}
 #prog{position:fixed;inset:0;z-index:9998;background:rgba(15,23,20,.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:16px;animation:pgin .18s ease-out}
@@ -102,25 +113,51 @@ details.adv[open]{padding-bottom:8px}
 
 <details id="guide"><summary>はじめに(使い方と撮り方)</summary>
 <div class="gd">
-<ol>
-<li><b>画像を選ぶ</b> … 山に沿って左から右へ撮った写真を、まとめて選びます(ファイル名順に自動で並びます)。1枚だけでも数えられます。</li>
-<li><b>合成する</b> … 「合成する」を押すと、隣り合う写真の重なりを<b>自動で見つけて</b>1枚につなぎます(ズレたつなぎ目だけ、「重ねて合わせる」や「対応点で合わせる」で直せます)。</li>
-<li><b>数える</b> … 「木口を数える」を押すと、メインのはい積みを自動で囲んで本数と直径を数えます。数え漏れや間違いは、クリックで直せます(操作は、数える画面の「操作ガイド」に、絵で示しています)。</li>
-<li><b>実際の本数を入れる</b>と、誤差(%)が表示されます。結果は、画像・PDF・Excelなどで保存できます。</li>
-</ol>
-<p class="gt">撮り方のコツ</p>
-<svg viewBox="0 0 380 86" width="380" role="img" aria-label="撮り方の図: 山に正面から向き、隣り合う写真が画面の3割以上、できれば5〜6割程度重なるように撮る" style="max-width:100%;display:block;margin:4px 0 8px">
-<rect x="30" y="6" width="160" height="52" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
-<rect x="110" y="14" width="160" height="52" rx="3" fill="none" stroke="var(--acc)" stroke-width="1.8" stroke-dasharray="4 3"/>
-<rect x="190" y="6" width="160" height="52" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
-<rect x="110" y="14" width="80" height="44" fill="var(--acc)" opacity=".22"/>
-<rect x="190" y="14" width="80" height="44" fill="var(--acc)" opacity=".22"/>
-<text x="190" y="81" font-size="13.5" font-weight="900" text-anchor="middle" fill="var(--acc)">← 重なりは3割以上（5〜6割程度がおすすめ） →</text></svg>
-<ul>
-<li>山に<b>正面</b>から向き、体の向きを変えずに、<b>並行に歩いて</b>撮ります。山までの距離と、カメラの高さは、そろえます。</li>
-<li>隣り合う写真で、<b>画面の3割以上（できれば5〜6割程度）が重なる</b>ように撮ります(8割以上の重ねすぎは枚数が増えて誤差が出やすくなるため不要です)。</li>
-<li>暗い写真や逆光が混ざっても、自動で明るさをそろえて数えます。</li>
-</ul></div></details>
+<p class="gt"><svg viewBox="0 0 36 22" width="28" height="17" aria-hidden="true" style="flex:none"><g stroke="#5a3219" stroke-width="1.6" fill="#f3d5b0"><circle cx="11" cy="6.5" r="5"/><circle cx="23" cy="6.5" r="5"/><circle cx="6" cy="15.5" r="5"/><circle cx="17.5" cy="15.5" r="5"/><circle cx="29" cy="15.5" r="5"/></g><g fill="#c4763b"><circle cx="11" cy="6.5" r="2.3"/><circle cx="23" cy="6.5" r="2.3"/><circle cx="6" cy="15.5" r="2.3"/><circle cx="17.5" cy="15.5" r="2.3"/><circle cx="29" cy="15.5" r="2.3"/></g></svg>💻 現場と事務所の使い分け（2段階の運用）</p>
+
+<div class="gcards">
+<div class="gcard"><span class="gb" style="margin-right:6px">① 現場で概算（スマホ）</span><b>カメラで撮影 → その場で確認</b><p>スマホのカメラで丸太の山の端から端まで撮影し、このページで選んで「合成」→「数える」と大まかな本数がすぐ分かります。</p></div>
+<div class="gcard"><span class="gb" style="margin-right:6px">② 事務所で詳細カウント（PC）</span><b>PCで読み込み → カウント修正</b><p>写真をPCへ送り、数え漏れや重複をマウスで直して結果を出力します（メール等で一部縮小された画像も自動で合成できます）。</p></div>
+</div>
+
+<p class="gt">🔢 基本の4ステップ</p>
+<div class="gsteps">
+<div class="gstep"><b>写真をまとめて選ぶ</b><p>左→右の順で自動並び。逆順は「並びを反転」、向き違いは「90°回転」で直せます。</p></div>
+<div class="gstep"><b>「合成する」を押す</b><p>重なりを自動で見つけて1枚につなぎます。ズレた箇所だけ手動で直せます。</p></div>
+<div class="gstep"><b>「木口を数える」を押す</b><p>メインの山を自動囲みして本数・直径を算出。漏れや間違いはタップで直せます。</p></div>
+<div class="gstep"><b>保存・出力する</b><p>実際の本数を入れると誤差(%)も表示。画像・PDF・Excelで保存できます。</p></div>
+</div>
+
+<p class="gt">📷 きれいに合成する撮り方のコツ（スマホのカメラ）</p>
+<svg viewBox="0 0 560 110" width="560" role="img" aria-label="撮り方の図: 左はカニ歩きで平行移動し画面を5〜6割重ねるOK例、右はその場で首振りするNG例" style="max-width:100%;display:block;margin:6px 0 10px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px">
+<g transform="translate(10,6)">
+<text x="130" y="14" font-size="13" font-weight="900" text-anchor="middle" fill="var(--acc)">⭕ OK：カニ歩きで平行移動（半分重ねる）</text>
+<rect x="20" y="24" width="110" height="42" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="75" y="30" width="110" height="42" rx="3" fill="none" stroke="var(--acc)" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="130" y="24" width="110" height="42" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="75" y="30" width="55" height="36" fill="var(--acc)" opacity=".24"/>
+<rect x="130" y="30" width="55" height="36" fill="var(--acc)" opacity=".24"/>
+<text x="130" y="90" font-size="12" font-weight="700" text-anchor="middle" fill="var(--acc)">重なり3割以上（5〜6割がベスト）</text>
+</g>
+<line x1="280" y1="12" x2="280" y2="98" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<g transform="translate(290,6)">
+<text x="130" y="14" font-size="13" font-weight="900" text-anchor="middle" fill="#c2410c">❌ NG：立ったまま首振り（端が歪む）</text>
+<rect x="35" y="26" width="190" height="14" rx="2" fill="var(--line)"/>
+<text x="130" y="37" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink)">丸太の山</text>
+<circle cx="130" cy="78" r="10" fill="#c2410c" opacity=".85"/>
+<text x="130" y="82" font-size="10" font-weight="900" text-anchor="middle" fill="#fff">人</text>
+<path d="M122 68 L75 43 M130 66 L130 43 M138 68 L185 43" stroke="#c2410c" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="130" y="100" font-size="11.5" font-weight="700" text-anchor="middle" fill="#c2410c">距離が変わり遠近差でズレやすくなります</text>
+</g>
+</svg>
+
+<div class="gtips">
+<div class="gtip"><b>① まずは「1.0倍」で撮る</b><span>0.5倍（広角）も使えますが端が歪みやすいため、距離が取れるなら1.0倍が最適です。</span></div>
+<div class="gtip"><b>② 画面長押しで「明るさ固定」</b><span>1枚目と2枚目で明るさが変わると失敗しやすくなります。断面を長押しして露出固定してから連写してください。</span></div>
+<div class="gtip"><b>③ 縦撮り・横撮り、混ざってもOK</b><span>高い場所は縦撮り、低い場所は横撮りなど、途中で縦横が混ざっても自動でサイズを合わせて合成できます（90度横倒しになった写真だけ「90°回転」で直せます）。</span></div>
+<div class="gtip"><b>④ 前の写真と「半分くらい」重ねる</b><span>3割未満だとつながらず、8割以上重ねすぎるとズレやすくなります。半分同じ丸太が写る感覚で進めてください。</span></div>
+</div>
+</div></details>
 
 
 <section class="step"><h2><span class="sn">1</span>画像を選ぶ・合成する</h2>
@@ -130,11 +167,6 @@ details.adv[open]{padding-bottom:8px}
 <span>1枚でもカウントできます。複数枚は左から右へ撮った順に並べます(ファイル名順に自動で並びます)。</span>
 </label>
 <div id="fe" style="color:#c2410c;font-size:14px;margin:6px 0"></div>
-<div class="opt"><button class="go" id="cmo" style="padding:8px 16px;font-size:15px">📷 カメラで撮りながら並べる</button> <span id="cme" style="color:#c2410c;font-size:14px"></span></div>
-<div id="cmp" hidden style="position:fixed;inset:0;z-index:9000;background:#111;color:#fff;padding:8px max(16px,env(safe-area-inset-right,16px)) 8px max(16px,env(safe-area-inset-left,16px));overflow:auto;display:flex;flex-direction:column;justify-content:flex-start;align-items:center"><div id="cmwrap" style="position:relative;flex:none;width:100%;max-width:960px;background:#000;border-radius:8px;overflow:hidden;cursor:pointer;touch-action:none"><video id="cmv" playsinline muted autoplay style="width:100%;max-height:70vh;object-fit:contain;display:block;transform-origin:center center"></video><canvas id="cmg" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none"></canvas><div id="cmfl" style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .18s"></div><div id="cmzbox" style="position:absolute;left:max(52px,calc(env(safe-area-inset-left,0px) + 36px));top:50%;transform:translateY(-50%);z-index:4;display:flex;flex-direction:column;gap:8px;align-items:center"><button type="button" id="cmzi" aria-label="ズームイン" style="width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.65);color:#fff;font:900 20px sans-serif;cursor:pointer">＋</button><span id="cmzv" style="background:rgba(0,0,0,.7);color:#fff;font:700 13px sans-serif;padding:2px 8px;border-radius:10px">1.0×</span><button type="button" id="cmzo" aria-label="ズームアウト" style="width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.65);color:#fff;font:900 20px sans-serif;cursor:pointer">−</button></div><button type="button" id="cms" aria-label="撮影" style="position:absolute;right:max(24px,calc(env(safe-area-inset-right,0px) + 16px));top:50%;transform:translateY(-50%);width:68px;height:68px;border-radius:50%;border:4px solid #fff;background:rgba(13,122,107,.9);box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:pointer;z-index:4;display:flex;align-items:center;justify-content:center"><span style="width:50px;height:50px;border-radius:50%;background:#fff;display:block"></span></button></div>
-<p style="flex:none;font-size:13px;color:#cbd5d1;margin:4px 0">右の丸ボタン、または<b>映像タップで撮影</b>（<b>推奨50%緑線</b>〜<b>許容35%白点線</b>）。</p>
-<div class="opt" style="flex:none;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;margin:2px 0 6px"><button class="go" id="cmz" style="padding:7px 14px;font-size:14px">1. 連番で保存(pile_01.jpg…)</button> <button class="go" id="cmd" style="padding:7px 14px;font-size:14px">2. 完了して一覧へ追加</button> <button class="go" id="cmu" style="padding:7px 12px;font-size:14px;background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)">1枚戻す</button> <button class="go" id="cmx" style="padding:7px 12px;font-size:14px;background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)">閉じる</button> <span id="cmn" style="font-weight:700;color:#38c2ad"></span></div>
-<div id="cmt" style="flex:none;display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;max-width:min(960px,100%);padding-bottom:4px"></div></div>
 <div class="list" id="list"></div>
 
 <div class="opt"><button class="go" id="rv" style="padding:6px 14px;font-size:14px" disabled>並びを反転(1→2→3 を 3→2→1 に)</button> <button class="go" id="rallL" style="padding:6px 14px;font-size:14px" disabled>全部左に90°</button> <button class="go" id="rallR" style="padding:6px 14px;font-size:14px" disabled>全部右に90°</button> <button class="go" id="nwsv" style="padding:6px 14px;font-size:14px" disabled>今の山を保存</button> <button class="go" id="nw" style="padding:6px 14px;font-size:14px;background:transparent;color:var(--ink);border:1px solid var(--line)">新しい山を始める(クリア)</button></div>
@@ -150,13 +182,13 @@ details.adv[open]{padding-bottom:8px}
 </details>
 
 <details class="adv"><summary>詳細設定(取り込み・合成)</summary>
-<div class="opt"><label>取り込む画像の大きさ(画質) <select id="qs"><option value="0">標準</option><option value="1">高(大きな画像向け)</option><option value="2">最高(さらに重い)</option></select></label> <span style="color:var(--mute);font-size:13px">画像を選ぶ前に設定してください。大きいほど細部がきれいですが、メモリと時間を使います。枚数が多いときは「標準」でも数えられます。</span></div>
-<div class="opt"><label>つなぎ方 <select id="mm"><option value="p" selected>対応点(推奨): 点を指定したつなぎ目は点で、それ以外は自動で合わせる</option><option value="a">自動(重なりを検出)</option><option value="m">手動(重なりと縦ずれを指定)</option><option value="c">連結(重なりが取れないとき: 丸太の大きさと地面の高さをそろえて並べる)</option></select></label>
+<div class="opt"><label>読み込む画質 <select id="qs"><option value="0">標準（スマホ・枚数が多いとき向け）</option><option value="1">高（PCでの仕上げ向け）</option><option value="2">最高（大型の山・細部重視）</option></select></label> <span style="color:var(--mute);font-size:13px">※画像を選ぶ前に設定してください。スマホは「標準」、PCでじっくり直すときは「高」がおすすめです。</span></div>
+<div class="opt"><label>つなぎ方 <select id="mm"><option value="p" selected>自動＋手動修正(推奨): 直した箇所だけ固定し、他は自動でつなぐ</option><option value="a">すべて自動(重なりを自動検出)</option><option value="m">すべて手動(数値で重なりと縦ずれを指定)</option><option value="c">単純連結(重なりが無いとき: 大きさと地面をそろえて横に並べる)</option></select></label>
 
-<label><input type="checkbox" id="cs" checked> 連結のとき、丸太の大きさ・地面の高さをそろえる</label>
-<label><input type="checkbox" id="rt" checked> 回転・斜め・あおり補正も使う(点を3組以上指定したとき。曲がった山に沿って合成できます)</label>
-<label><input type="checkbox" id="fz" checked> 強い振り向き角・あおりを正面向きに補正(丸太の大きさが画像の左右・上下で22%以上違う画像だけ。直径の計測も正面基準になります)</label>
-<label><input type="checkbox" id="pf" checked> 視差補正(対応点が4組以上のつなぎ目で、残りのずれを局所的に補正)</label>
+<label><input type="checkbox" id="cs" checked> 単純連結のとき、丸太の大きさと地面の高さをそろえる</label>
+<label><input type="checkbox" id="rt" checked> 曲がった山に合わせて傾き・斜めも補正する(対応点を3組以上指定したとき)</label>
+<label><input type="checkbox" id="fz" checked> 斜めから撮った写真を正面向きに自動補正する(左右・上下で丸太の大きさが22%以上違う写真だけ)</label>
+<label><input type="checkbox" id="pf" checked> つなぎ目の細かいズレをなじませる(対応点が4組以上あるつなぎ目)</label>
 <label>縦ずれの許容 ±<input type="number" id="vy" value="15" min="1" max="30" style="width:60px">%</label> <label>倍率の許容 ±<input type="number" id="stt" value="10" min="0" max="20" style="width:60px">%</label></div>
 <div class="opt"><label>撮影の重なり(目安) <select id="pre"><option value="">そのまま(8〜50%)</option><option value="wide" selected>広め(8〜85%): どんな被せ方でも自動認識</option><option value="30">3割前後(15〜50%)</option><option value="60">半分〜2/3(35〜75%)</option></select></label> <span style="color:var(--mute);font-size:13px">選ぶと、下の「重なり・縦ずれ・倍率・端の除外」が、その撮り方向けに設定されます</span></div>
 <div class="opt"><label>隣り合う画像の重なり(幅に対する割合): <input type="number" id="ov0" value="8" min="2" max="80">% 〜 <input type="number" id="ov1" value="85" min="5" max="90">%</label></div>
@@ -172,7 +204,7 @@ details.adv[open]{padding-bottom:8px}
 
 <section id="cnt" hidden>
 
-<details class="ogd"><summary>操作ガイド(タップで図解を開く)</summary><div class="ogrid"><div role="button" tabindex="0" class="ocard " data-act="area"><span class="ot">1 範囲を囲む</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="頂点を左クリックして範囲を囲む"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mh"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><polygon points="70,48 110,52 138,32 120,12 82,16" fill="var(--acc)" fill-opacity=".12" stroke="var(--acc)" stroke-width="1.6" stroke-dasharray="4 3"/><circle cx="70" cy="48" r="3.2" class="dt" /><circle cx="110" cy="52" r="3.2" class="dt" /><circle cx="138" cy="32" r="3.2" class="dt" /><circle cx="120" cy="12" r="3.2" class="dt" /><circle cx="82" cy="16" r="3.2" class="dt" /><g transform="translate(126,40)"><path d="M0 0L0 14L4 10.5L7 16L9.5 14.8L6.7 9.4L12 9Z" fill="currentColor" stroke="var(--panel)" stroke-width="1"/></g></svg><span class="od">「範囲選択」にして、頂点を3つ以上、左クリック(頂点ドラッグ=移動 / 線クリック=点追加 / 右クリック=点削除)</span></div><div role="button" tabindex="0" class="ocard " data-act="count"><span class="ot">2 木口を数える</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="木口を数える"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><circle cx="80" cy="38" r="10" class="cc" /><circle cx="104" cy="28" r="10" class="cc" /><circle cx="124" cy="46" r="10" class="cc" /><circle cx="112" cy="48" r="0" class="cc" /><text x="100" y="12" font-size="11" fill="currentColor" text-anchor="middle">全部で 42 本</text></svg><span class="od">押すと、数えます(範囲を囲んだときは、その中だけ)</span></div><div role="button" tabindex="0" class="ocard owide" data-act="edit"><span class="ot">3 円を直す</span><span class="orow"><svg viewBox="0 0 150 66" width="104" height="46" role="img" aria-label="左クリックで円を削除・追加"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mh"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><circle cx="78" cy="34" r="14" class="cc" /><path d="M71 27L85 41M85 27L71 41" stroke="#d33" stroke-width="2.4" stroke-linecap="round"/><circle cx="120" cy="34" r="13" class="cm" /><path d="M120 28V40M114 34H126" stroke="#c0c" stroke-width="2.2" stroke-linecap="round"/><g transform="translate(128,40)"><path d="M0 0L0 14L4 10.5L7 16L9.5 14.8L6.7 9.4L12 9Z" fill="currentColor" stroke="var(--panel)" stroke-width="1"/></g></svg><span class="orl"><b>左クリック</b><br>円の上=削除 / 何もない所=追加(マゼンタ)</span></span><span class="orow"><svg viewBox="0 0 150 66" width="104" height="46" role="img" aria-label="右ボタンを押したままドラッグで移動"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mh"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><circle cx="84" cy="34" r="14" class="cc" /><path d="M104 34H136M129 28L136 34L129 40" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="84" cy="34" r="3" fill="var(--acc)"/></svg><span class="orl"><b>右ボタンを押したままドラッグ</b><br>円を動かす</span></span><span class="orow"><svg viewBox="0 0 150 66" width="104" height="46" role="img" aria-label="右ボタンを押したままホイールで大きさ変更"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mh"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mh" stroke="currentColor" stroke-width="1"/></g><circle cx="96" cy="34" r="12" class="cc" /><circle cx="96" cy="34" r="22" class="cc" stroke-dasharray="3 3"/><path d="M112 18L122 8M116 8H122V14M80 50L70 60M70 54V60H76" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="orl"><b>右ボタンを押したまま+ホイール</b><br>円の大きさ(Alt+ホイールでも可)</span></span><span class="od">「円を直す」にして、数え漏れ・誤検出を直す</span></div><div role="button" tabindex="0" class="ocard " data-act="scale"><span class="ot">長さ(cm)を指定</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="2点を左クリックして長さを指定"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mh"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><path d="M70 44H138" stroke="var(--acc)" stroke-width="2"/><circle cx="70" cy="44" r="3.5" class="dt" /><circle cx="138" cy="44" r="3.5" class="dt" /><text x="104" y="36" font-size="11" text-anchor="middle" fill="currentColor">30 cm</text><g transform="translate(132,46)"><path d="M0 0L0 14L4 10.5L7 16L9.5 14.8L6.7 9.4L12 9Z" fill="currentColor" stroke="var(--panel)" stroke-width="1"/></g></svg><span class="ocm">実長 <input type="number" id="cm" min="1" step="0.5" placeholder="例 30" inputmode="decimal"> cm</span><span class="ocm">材長(任意) <select id="vl" onclick="event.stopPropagation()"><option value="">指定なし</option><option value="4">4 m</option><option value="3.68">3.68 m</option><option value="3">3 m</option></select></span><span class="od">実長を入れて、このカードを押す(Enterでも可)。そのあと、画像で、長さの分かる所の両端を2回クリック</span></div><div role="button" tabindex="0" class="ocard " data-act="view"><span class="ot">画像の拡大・移動</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="ホイールで画像を拡大縮小"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mh" stroke="currentColor" stroke-width="1"/></g><rect x="62" y="8" width="80" height="50" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="88" cy="33" r="8" class="cc" /><circle cx="108" cy="40" r="6" class="cc" /><circle cx="120" cy="24" r="7" class="cc" /></svg><span class="od">ホイールで拡大縮小、左ドラッグで動かす</span></div></div><p class="hint" style="margin:0">マウスの絵で色がついた所が、使うボタンです。スマホ・タブレットでは、タップとピンチで操作します。誤操作は「元に戻す」で戻せます。</p></details>
+<details class="ogd"><summary>操作ガイド(タップで図解を開く)</summary><div class="ogrid"><div role="button" tabindex="0" class="ocard " data-act="area"><span class="ot">1 数える範囲を囲む</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="頂点をタップして範囲を囲む"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mh"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><polygon points="70,48 110,52 138,32 120,12 82,16" fill="var(--acc)" fill-opacity=".12" stroke="var(--acc)" stroke-width="1.6" stroke-dasharray="4 3"/><circle cx="70" cy="48" r="3.2" class="dt" /><circle cx="110" cy="52" r="3.2" class="dt" /><circle cx="138" cy="32" r="3.2" class="dt" /><circle cx="120" cy="12" r="3.2" class="dt" /><circle cx="82" cy="16" r="3.2" class="dt" /><g transform="translate(126,40)"><path d="M0 0L0 14L4 10.5L7 16L9.5 14.8L6.7 9.4L12 9Z" fill="currentColor" stroke="var(--panel)" stroke-width="1"/></g></svg><span class="od">「範囲選択」で角を3つ以上タップ(角をタップ=削除 / 線タップ=点追加)</span></div><div role="button" tabindex="0" class="ocard " data-act="count"><span class="ot">2 木口を数える</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="木口を数える"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><circle cx="80" cy="38" r="10" class="cc" /><circle cx="104" cy="28" r="10" class="cc" /><circle cx="124" cy="46" r="10" class="cc" /><circle cx="112" cy="48" r="0" class="cc" /><text x="100" y="12" font-size="11" fill="currentColor" text-anchor="middle">全部で 42 本</text></svg><span class="od">タップすると数えます(範囲を囲まなければメインの山を自動判別)</span></div><div role="button" tabindex="0" class="ocard owide" data-act="edit"><span class="ot">3 数え漏れ・間違いを直す</span><span class="orow"><svg viewBox="0 0 150 66" width="104" height="46" role="img" aria-label="タップ・左クリックで円を削除・追加"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mh"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><circle cx="78" cy="34" r="14" class="cc" /><path d="M71 27L85 41M85 27L71 41" stroke="#d33" stroke-width="2.4" stroke-linecap="round"/><circle cx="120" cy="34" r="13" class="cm" /><path d="M120 28V40M114 34H126" stroke="#c0c" stroke-width="2.2" stroke-linecap="round"/><g transform="translate(128,40)"><path d="M0 0L0 14L4 10.5L7 16L9.5 14.8L6.7 9.4L12 9Z" fill="currentColor" stroke="var(--panel)" stroke-width="1"/></g></svg><span class="orl"><b>タップ ／ 左クリック</b><br>円の上＝消す ／ 何もない所＝足す(ピンク色)</span></span><span class="orow"><svg viewBox="0 0 150 66" width="104" height="46" role="img" aria-label="右ドラッグで円を移動"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mh"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><circle cx="84" cy="34" r="14" class="cc" /><path d="M104 34H136M129 28L136 34L129 40" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="84" cy="34" r="3" fill="var(--acc)"/></svg><span class="orl"><b>PC：右ドラッグ</b><br>円の位置をズラす</span></span><span class="orow"><svg viewBox="0 0 150 66" width="104" height="46" role="img" aria-label="右ボタン+ホイールで大きさ変更"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mh"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mh" stroke="currentColor" stroke-width="1"/></g><circle cx="96" cy="34" r="12" class="cc" /><circle cx="96" cy="34" r="22" class="cc" stroke-dasharray="3 3"/><path d="M112 18L122 8M116 8H122V14M80 50L70 60M70 54V60H76" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="orl"><b>PC：右ボタン＋ホイール</b><br>円の大きさを変える(Alt+ホイールでも可)</span></span><span class="od">「円を直す」にして、数え漏れや誤検出を直します</span></div><div role="button" tabindex="0" class="ocard " data-act="scale"><span class="ot">4 直径(cm)・材積を出す</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="2点をタップして長さを指定"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mh"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mn" stroke="currentColor" stroke-width="1"/></g><path d="M70 44H138" stroke="var(--acc)" stroke-width="2"/><circle cx="70" cy="44" r="3.5" class="dt" /><circle cx="138" cy="44" r="3.5" class="dt" /><text x="104" y="36" font-size="11" text-anchor="middle" fill="currentColor">30 cm</text><g transform="translate(132,46)"><path d="M0 0L0 14L4 10.5L7 16L9.5 14.8L6.7 9.4L12 9Z" fill="currentColor" stroke="var(--panel)" stroke-width="1"/></g></svg><span class="ocm">実長 <input type="number" id="cm" min="1" step="0.5" placeholder="例 30" inputmode="decimal"> cm</span><span class="ocm">材長(任意) <select id="vl" onclick="event.stopPropagation()"><option value="">指定なし</option><option value="4">4 m</option><option value="3.68">3.68 m</option><option value="3">3 m</option></select></span><span class="od">スケール等の長さを入れてこのカードを押す → 画像上の両端を2回タップ</span></div><div role="button" tabindex="0" class="ocard " data-act="view"><span class="ot">5 拡大・移動</span><svg viewBox="0 0 150 66" width="150" height="66" role="img" aria-label="拡大と移動"><g transform="translate(4,10)"><path d="M15 2A13 13 0 0 0 2 15V18H15Z" class="mn"/><path d="M15 2A13 13 0 0 1 28 15V18H15Z" class="mn"/><rect x="2" y="2" width="26" height="40" rx="13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 18H28M15 2V18" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="13" y="6" width="4" height="8" rx="2" class="mh" stroke="currentColor" stroke-width="1"/></g><rect x="62" y="8" width="80" height="50" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="88" cy="33" r="8" class="cc" /><circle cx="108" cy="40" r="6" class="cc" /><circle cx="120" cy="24" r="7" class="cc" /></svg><span class="od">ピンチ／ホイールで拡大縮小、ドラッグで移動(素早く2回タップで全体表示)</span></div></div><p class="hint" style="margin:0">マウスの絵で色がついた所が、使うボタンです。スマホ・タブレットでは、タップ・ピンチ・1本指ドラッグで操作し、拡大中は素早く2回タップ(または右上の「全体」)で全体表示に戻せます。誤操作は「元に戻す」で戻せます。</p></details>
 <script>(function(){const $=id=>document.getElementById(id);let bt=0;
 function flash(el){if(!el)return;el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}
 function cur(){const r=document.querySelector('input[name=md]:checked');return r?r.value:'area'}
@@ -202,8 +234,7 @@ $('mds').addEventListener('change',e=>{const v=e.target.value;
 if(v==='count'){upd();doCount();e.target.blur();return}
 if(v==='area'){if(doArea())toast(MS.area);e.target.blur();return}
 mode(v);
-if(0){}
-else if(v==='scale'){const c=$('cm2');if(!(+c.value>0)){flash(c);try{c.focus()}catch(_){}toast('実長(cm)を入れてから、画像で長さの分かる所の両端を2回クリック',4200)}else toast(MS.scale)}
+if(v==='scale'){const c=$('cm2');if(!(+c.value>0)){flash(c);try{c.focus()}catch(_){}toast('実長(cm)を入れてから、画像で長さの分かる所の両端を2回クリック',4200)}else toast(MS.scale)}
 else toast(MS[v]);
 if(v!=='scale')e.target.blur()});
 $('mun').addEventListener('click',()=>{if(cur()==='area'&&window.__polyUndo)window.__polyUndo();else $('un').click()});
@@ -221,9 +252,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <div class="opt" id="tonebar"><b>照度(見え方)</b> <label>明るさ <input type="range" id="tb" min="50" max="400" step="5" value="100"> <span id="tbv">100%</span></label> <label>暗部を持ち上げ <input type="range" id="tg" min="100" max="300" step="5" value="100"> <span id="tgv">1.00</span></label> <label><input type="checkbox" id="tx" checked> 出力画像にも反映</label> <button class="go" id="tr0" style="padding:4px 12px;font-size:13px">元に戻す</button> <label style="margin-left:8px"><input type="checkbox" id="shs" checked> 画像の番号・切り替わり位置を表示</label></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="tgf" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR id="tgr" type="gamma" amplitude="1" exponent="1" offset="0"/><feFuncG id="tgg" type="gamma" amplitude="1" exponent="1" offset="0"/><feFuncB id="tgb" type="gamma" amplitude="1" exponent="1" offset="0"/></feComponentTransfer></filter></svg>
 <details class="adv"><summary>詳細設定(数え方・表示)</summary><div class="opt"><label>検出の拡大率 <input type="number" id="ks" value="0" min="0" step="0.1" style="width:64px">(0=自動)</label>
-<label>暗い色の許容 <select id="cl"><option value="0">標準</option><option value="1" selected>広め</option><option value="2">さらに広め</option></select></label>
-<label><input type="checkbox" id="pi" checked> 元の画像ごとに数える(推奨。合成が曲がっても大きくなっても、画質を落とさず数えます)</label>
-<label><input type="checkbox" id="eg" checked> 輪郭で精度を上げる(推奨)</label>
+<label>日陰・暗い断面の拾いやすさ <select id="cl"><option value="0">標準</option><option value="1" selected>広め（推奨）</option><option value="2">さらに広め（日陰が多い山向け）</option></select></label>
+<label><input type="checkbox" id="pi" checked> 元の写真ごとに数える(推奨。合成後の歪みに影響されず高画質のまま数えます)</label>
+<label><input type="checkbox" id="eg" checked> 年輪・丸太のフチを見て精度を上げる(推奨)</label>
 <label hidden><input type="checkbox" id="hf"> 中央が黒い木口も拾う(試験的)</label>
 <label hidden><input type="checkbox" id="dk"> 暗い木口の円弧検出(試験的・誤検出が増えることがあります)</label>
 <label><input type="checkbox" id="dd"> 重複した円を除く(つなぎ目付近の同じ丸太)</label>
@@ -244,7 +275,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <section id="sv" hidden>
 <h2>保存した山</h2>
-<p class="lead">この画面を開いている間だけ保管されます。ページを閉じる・再読み込みすると消えるので、作業が終わったらPDFや集計を出力してください。</p>
+<p class="lead">このブラウザ(この端末)に自動保存され、ページを閉じても残ります。閲覧履歴やサイトデータを消去すると消えるため、作業が終わったらPDFや集計も出力してください。</p>
 <div id="pl"></div>
 <div id="pt" style="font-weight:900;font-size:20px;margin:8px 0"></div>
 <div class="opt">用紙 <select id="pm"><option value="p">A4縦</option><option value="l">A4横</option><option value="c">1枚の長いページ(連続)</option></select> <button class="go" id="pdf" style="padding:6px 14px;font-size:14px">全山をPDF出力</button>
@@ -252,7 +283,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </section>
 
 <details class="adv"><summary>このツールについて</summary>
-<p class="note">方式: 隣り合う写真は、手動で指定した対応点(同じ丸太の中心)から、移動・拡大・回転・斜め・あおりを、点の数に応じて選んで合わせます。丸太の数は、元の写真1枚ごとに、木口の橙色の領域と輪郭から円を探して数え、合成画像上に置きます。重なる部分の同じ丸太は、見た目の一致で1つにまとめます。直径は、木口の橙色の部分(樹皮を除く)を測るので、外径よりやや小さく出ます。</p></details>
+<p class="note">仕組み: 隣り合う写真の同じ丸太（木口）を自動で見つけて位置を合わせ、つなぎ目が丸太の真ん中を切らないように避けながら1枚に合成します。カウントは元の写真1枚ごとの高画質な状態で行い、重なり部分の重複は自動で除きます。直径は木口の断面部分（樹皮の内側）を測るため、外径よりやや小さめに出ます。</p></details>
 </main>
 <script>
 const $=s=>document.querySelector(s);
@@ -264,39 +295,42 @@ let ABORT=false;const pause=()=>new Promise((r,j)=>setTimeout(()=>ABORT?j(new Er
 /* ---------- 入力 ---------- */
 function loadImg(src){return new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(new Error('decode'));im.src=src})}
 const readAsURL=f=>new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>res(fr.result);fr.onerror=()=>rej(fr.error||new Error('read'));fr.readAsDataURL(f)});
-/* 読み込みは3段構え: ①一時URL(軽い) → ②データURL → ③createImageBitmap。iPhoneで起きやすい失敗に備える */
-async function decodeFile(f){
-try{const u=URL.createObjectURL(f);try{const im=await loadImg(u);im._u=u;return im}catch(e){URL.revokeObjectURL(u)}}catch(e){}
-try{return await loadImg(await readAsURL(f))}catch(e){}
-if(window.createImageBitmap)return await window.createImageBitmap(f);
-throw new Error('decode')}
-
-/* 1枚単体の向きスコア(0°/右90°/左90°のどれが「下が地面・上が空」らしいか) */
-function orientScore(c){const w=80,h=Math.max(8,Math.round(80*c.height/c.width)),k=document.createElement('canvas');k.width=w;k.height=h;k.getContext('2d').drawImage(c,0,0,w,h);const d=k.getContext('2d').getImageData(0,0,w,h).data;
-const Y=new Float32Array(w*h);for(let i=0;i<w*h;i++)Y[i]=.299*d[4*i]+.587*d[4*i+1]+.114*d[4*i+2];
-const band=(x0,y0,x1,y1)=>{let sky=0,gnd=0,log=0,sy=0,edge=0,n=0;for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++){const i=y*w+x,p=i*4,r=d[p],g=d[p+1],b=d[p+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),sat=mx?(mx-mn)/mx:0;
-if(mx>135&&b>=r-6&&sat<.55)sky++;if(mx<130&&r-b<22)gnd++;if(r>g&&r-b>20&&sat>.18)log++;sy+=Y[i];
-if(x>0&&x<w-1&&y>0&&y<h-1)edge+=Math.abs(Y[i+1]-Y[i-1])+Math.abs(Y[i+w]-Y[i-w]);n++}
-n=Math.max(1,n);const my=sy/n,me=edge/n,darkSky=(my<28&&me<14)?1:0,texGnd=(my<75&&me>=14)?Math.min(1,me/35):0;
-return{sky:Math.max(sky/n,darkSky),gnd:Math.max(gnd/n*.7,texGnd),log:log/n,my}};
-const mw=Math.max(3,Math.round(w*.08)),mh=Math.max(3,Math.round(h*.08)),L=band(0,0,mw,h),R=band(w-mw,0,w,h),T=band(0,0,w,mh),B=band(0,h-mh,w,h);
-/* 昼の空・夜の無地暗部＋地面の木くずテクスチャ＋手前側のライト明るさ勾配を総合評価 */
-const sc=(gndB,skyB,sideA,sideB)=>(gndB.gnd+skyB.sky)+(sideA.log+sideB.log)*.45-(skyB.gnd+gndB.sky)-(gndB.log+skyB.log)*.4+Math.max(-.25,Math.min(.25,(gndB.my-skyB.my)/180));
-return{s0:sc(B,T,L,R),sR:sc(L,R,T,B),sL:sc(R,L,T,B)}}
-/* 前の画像(prevCがあれば)との重なり相関も加味して、0° / +90° / -90° の最適な向きを選ぶ */
-function autoOrient(c,prevC){const o=orientScore(c),cands=[{dir:0,cv:c,sc:o.s0},{dir:1,cv:rotCanvas(c,1),sc:o.sR},{dir:-1,cv:rotCanvas(c,-1),sc:o.sL}];
-if(prevC){const A=prep(prevC,{w0:96,col:true})[0];for(const q of cands){const B=prep(q.cv,{w0:96,col:true})[0],r=search(A,B,[A.w*.15,A.w*.88,2],[-.12*A.h,.12*A.h,2],[.95,1,1.05],2,false);q.sc+=Math.max(0,r.c)*1.4}}
-else{if(o.sR>.22&&o.sR>=o.sL&&o.sR>o.s0+.08)return cands[1].cv;if(o.sL>.22&&o.sL>o.sR&&o.sL>o.s0+.08)return cands[2].cv;return c}
-cands.sort((a,b)=>b.sc-a.sc);return cands[0].cv}
-
-async function readFile(f,prevC,keepDir){const im=await decodeFile(f),W=im.naturalWidth||im.width,H=im.naturalHeight||im.height;if(!W||!H)throw new Error('size');
-const s=Math.min(1,MAXS/Math.max(W,H));let c=document.createElement('canvas');c.width=Math.max(1,Math.round(W*s));c.height=Math.max(1,Math.round(H*s));c.getContext('2d').drawImage(im,0,0,c.width,c.height);
-if(im._u)URL.revokeObjectURL(im._u);if(im.close)im.close();if(!keepDir)c=autoOrient(c,prevC);return{name:f.name,c,thumb:c.toDataURL('image/jpeg',.6)}}
+/* 読み込みは3段構え: ①createImageBitmap(最速) → ②一時URL → ③データURL */
+async function decodeFile(f){try{const u=URL.createObjectURL(f);try{const im=await loadImg(u);im._u=u;return im}catch(e){URL.revokeObjectURL(u)}}catch(e){}return await loadImg(await readAsURL(f))}
+function makeThumb(c){const tw=160,th=Math.max(1,Math.round(tw*c.height/c.width)),k=document.createElement('canvas');k.width=tw;k.height=th;k.getContext('2d').drawImage(c,0,0,tw,th);return k.toDataURL('image/jpeg',.65)}
+async function readFile(f){
+  let im=null;
+  if(window.createImageBitmap){try{im=await window.createImageBitmap(f)}catch(_){}}
+  if(!im)im=await decodeFile(f);
+  const W=im.naturalWidth||im.width,H=im.naturalHeight||im.height;if(!W||!H)throw new Error('size');
+  const s=Math.min(1,MAXS/Math.max(W,H)),cw=Math.max(1,Math.round(W*s)),ch=Math.max(1,Math.round(H*s));
+  let c=document.createElement('canvas');c.width=cw;c.height=ch;c.getContext('2d').drawImage(im,0,0,cw,ch);
+  if(im._u)URL.revokeObjectURL(im._u);if(im.close)im.close();
+  return{name:f.name,c,thumb:makeThumb(c)}
+}
 const IMGEXT=/\.(jpe?g|png|heic|heif|webp|gif|bmp|tiff?)$/i;
-async function add(files,keepDir){ABORT=false;files=[...files].sort((x,y)=>x.name.localeCompare(y.name,undefined,{numeric:true}));const bad=[],fe=$('#fe');let n=0;
-for(const f of files){if(!(/^image\//.test(f.type)||IMGEXT.test(f.name)))continue;n++;fe.textContent=`読み込み中… ${n}/${files.length}`;try{const prev=items.length?items[items.length-1].c:null;items.push(await readFile(f,prev,keepDir));await pause()}catch(e){bad.push(f.name)}}
-draw();fe.textContent=bad.length?`読み込めなかった画像: ${bad.join(', ')}。HEIC形式などの場合は、iPhoneの「設定→カメラ→フォーマット→互換性優先」にするか、共有時に「最も互換性の高い」を選んで、JPEGにしてください。`:'';
-if(!n&&files.length)fe.textContent='画像ファイルとして認識できませんでした。'}
+async function add(files){
+  ABORT=false;
+  const list=[...files].filter(f=>/^image\//.test(f.type)||IMGEXT.test(f.name)).sort((x,y)=>x.name.localeCompare(y.name,undefined,{numeric:true}));
+  const bad=[],fe=$('#fe');
+  if(!list.length){if(files.length)fe.textContent='画像ファイルとして認識できませんでした。';return}
+  const out=new Array(list.length);let done=0,idx=0;
+  fe.textContent=`読み込み中… 0/${list.length}`;
+  /* スマホは3並列、PCは4並列で同時デコード（メモリを抑えつつ最速化） */
+  const workers=Math.min(MOBILE?3:4,list.length);
+  await Promise.all(Array.from({length:workers},async()=>{
+    while(true){
+      if(ABORT)return;
+      const i=idx++;if(i>=list.length)return;
+      try{out[i]=await readFile(list[i])}catch(_){bad.push(list[i].name)}
+      done++;fe.textContent=`読み込み中… ${done}/${list.length}`;
+      await pause();
+    }
+  }));
+  for(const r of out)if(r)items.push(r);
+  draw();
+  fe.textContent=bad.length?`読み込めなかった画像: ${bad.join(', ')}。HEIC形式などの場合は、iPhoneの「設定→カメラ→フォーマット→互換性優先」にするか、共有時に「最も互換性の高い」を選んで、JPEGにしてください。`:'';
+}
 
 /* 画像を90度回転(dir: +1=右/時計回り, -1=左)。横向き・縦向きが混ざった写真や、向きが違う写真を、並べ替えの段階で直す。補正前の元画像(o)も同じに回す */
 function rotCanvas(c,dir){const k=document.createElement('canvas');k.width=c.height;k.height=c.width;const x=k.getContext('2d');x.translate(dir>0?k.width:0,dir>0?0:k.height);x.rotate(dir*Math.PI/2);x.drawImage(c,0,0);return k}
@@ -332,36 +366,7 @@ const el=l.children[i]&&l.children[i].querySelector('img');if(el)el.src=k.toData
 let adjT=null;const adjChange=()=>{$('#akv').textContent=(+$('#ak').value).toFixed(2);clearTimeout(adjT);adjT=setTimeout(refreshThumbs,120)};
 $('#ak').oninput=adjChange;$('#aeg').onchange=adjChange;
 $('#ar').onclick=()=>{$('#ak').value=0;adjChange()};
-/* ---------- カメラで撮りながら並べる(前の写真の右端35%を半透明ガイドとして重ねる) ---------- */
-(()=>{const v=$('#cmv'),g=$('#cmg'),shots=[];let stream=null,wl=null,ghost=null,ghostZ=1,zoom=1,zMin=1,zMax=3,hwZoom=false;
-const err=m=>{$('#cme').textContent=m||''},pad=n=>String(n).padStart(2,'0'),nm=i=>`pile_${pad(i+1)}.jpg`;
-const setZoom=async nz=>{zoom=Math.max(zMin,Math.min(zMax,Math.round(nz*10)/10));if($('#cmzv'))$('#cmzv').textContent=zoom.toFixed(1)+'×';const tr=stream&&stream.getVideoTracks()[0];if(hwZoom&&tr){try{await tr.applyConstraints({advanced:[{zoom}]});v.style.transform=''}catch(_){v.style.transform=zoom>1?`scale(${zoom})`:''}}else{v.style.transform=zoom>1?`scale(${zoom})`:''}ghostDraw()};
-function ghostDraw(){const cw=v.clientWidth,ch=v.clientHeight;if(!cw||!ch)return;g.width=cw;g.height=ch;const x=g.getContext('2d');x.clearRect(0,0,cw,ch);if(!ghost)return;
-const vw=v.videoWidth||ghost.width,vh=v.videoHeight||ghost.height,sc=Math.min(cw/vw,ch/vh),dw=vw*sc,dh=vh*sc,ox=(cw-dw)/2,oy=(ch-dh)/2;
-const gw=dw*.5,gw35=dw*.35,relZ=zoom/(ghostZ||1),dstH=dh*relZ,dstW=ghost.width*(dstH/ghost.height),dx0=ox+gw-dstW,dy0=oy+(dh-dstH)/2;x.save();x.beginPath();x.rect(ox,oy,dw,dh);x.clip();
-x.globalAlpha=.42;x.drawImage(ghost,0,0,ghost.width,ghost.height,dx0,dy0,dstW,dstH);x.globalAlpha=1;x.font='bold 12px sans-serif';x.textBaseline='top';
-x.setLineDash([6,5]);x.strokeStyle='rgba(255,255,255,.85)';x.lineWidth=1.8;x.beginPath();x.moveTo(ox+gw35,oy);x.lineTo(ox+gw35,oy+dh);x.stroke();x.fillStyle='rgba(0,0,0,.6)';x.fillRect(ox+gw35-34,oy+6,32,18);x.fillStyle='#fff';x.fillText('35%',ox+gw35-30,oy+9);
-x.setLineDash([]);x.strokeStyle='#38c2ad';x.lineWidth=2.5;x.beginPath();x.moveTo(ox+gw,oy);x.lineTo(ox+gw,oy+dh);x.stroke();x.fillStyle='rgba(13,122,107,.88)';x.fillRect(ox+gw+4,oy+6,56,18);x.fillStyle='#fff';x.fillText('推奨50%',ox+gw+7,oy+9);x.restore()}
-async function lock(){try{if(navigator.wakeLock&&stream)wl=await navigator.wakeLock.request('screen')}catch(e){}}
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&stream)lock()});
-function thumbs(){const b=$('#cmt');b.innerHTML='';shots.forEach((s,i)=>{const im=document.createElement('canvas');im.width=72;im.height=Math.round(72*s.c.height/s.c.width);im.getContext('2d').drawImage(s.c,0,0,im.width,im.height);im.title=nm(i);b.appendChild(im)});$('#cmn').textContent=shots.length?`${shots.length}枚撮影済み`:'';const last=shots[shots.length-1];ghost=last?last.c:null;ghostZ=last?(last.z||1):1;ghostDraw()}
-function stop(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}if(wl){try{wl.release()}catch(e){}wl=null}v.srcObject=null;zoom=1;v.style.transform='';document.body.style.overflow='';$('#cmp').hidden=true;$('#cmo').hidden=false}
-$('#cmo').onclick=async()=>{err('');try{if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('このブラウザではカメラを使えません(https:// で開いてください)。');stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:4032},height:{ideal:3024}},audio:false});v.srcObject=stream;await v.play();const tr=stream.getVideoTracks()[0],cap=tr&&tr.getCapabilities?tr.getCapabilities():{};if(cap.zoom){hwZoom=true;zMin=cap.zoom.min||1;zMax=Math.min(5,cap.zoom.max||3)}else{hwZoom=false;zMin=1;zMax=3}setZoom(1);document.body.style.overflow='hidden';$('#cmp').hidden=false;$('#cmo').hidden=true;await lock();thumbs();setTimeout(ghostDraw,120)}catch(e){stop();err('カメラを起動できませんでした: '+(e&&e.message||e))}};
-const ghostSync=()=>{ghostDraw();setTimeout(ghostDraw,250)};
-v.addEventListener('loadedmetadata',ghostSync);v.addEventListener('resize',ghostSync);window.addEventListener('resize',ghostSync);window.addEventListener('orientationchange',ghostSync);
-if($('#cmzbox'))$('#cmzbox').onclick=e=>e.stopPropagation();
-if($('#cmzi'))$('#cmzi').onclick=e=>{e.stopPropagation();setZoom(zoom+.2)};
-if($('#cmzo'))$('#cmzo').onclick=e=>{e.stopPropagation();setZoom(zoom-.2)};
-const snap=()=>{$('#cms').click()};
-$('#cms').onclick=e=>{if(e)e.stopPropagation();if(!v.videoWidth)return;const fl=$('#cmfl');if(fl){fl.style.opacity='0.65';setTimeout(()=>{fl.style.opacity='0'},90)}const vw=v.videoWidth,vh=v.videoHeight,dz=(!hwZoom&&zoom>1)?zoom:1,sw=Math.round(vw/dz),sh=Math.round(vh/dz),sx=Math.round((vw-sw)/2),sy=Math.round((vh-sh)/2);const c=document.createElement('canvas');c.width=sw;c.height=sh;c.getContext('2d').drawImage(v,sx,sy,sw,sh,0,0,sw,sh);const curZ=zoom;c.toBlob(b=>{shots.push({c,b,z:curZ});thumbs()},'image/jpeg',.92)};
-{const cw=$('#cmwrap');let p0=0,z0=1,skipTap=false;if(cw){cw.addEventListener('touchstart',e=>{if(e.touches.length>=2){skipTap=true;p0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=zoom}else if(e.touches.length===1)skipTap=false},{passive:true});cw.addEventListener('touchmove',e=>{if(e.touches.length>=2&&p0>0){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);setZoom(z0*(d/p0))}},{passive:true});cw.onclick=e=>{if(skipTap){skipTap=false;return}snap()}}}
-document.addEventListener('keydown',e=>{if(!$('#cmp').hidden&&(e.key===' '||e.key==='Enter'||e.key==='AudioVolumeUp'||e.key==='VolumeUp')){e.preventDefault();snap()}});
-$('#cmu').onclick=()=>{shots.pop();thumbs()};
-$('#cmx').onclick=()=>{stop();err('')};
-$('#cmd').onclick=async()=>{if(!shots.length){err('まだ撮影していません。');return}const fs=shots.map((s,i)=>new File([s.b],nm(i),{type:'image/jpeg'}));shots.length=0;thumbs();stop();await add(fs,true)};
-$('#cmz').onclick=async()=>{if(!shots.length){err('まだ撮影していません。');return}const fs=shots.map((s,i)=>new File([s.b],nm(i),{type:'image/jpeg'}));try{if(navigator.canShare&&navigator.canShare({files:fs})){await navigator.share({files:fs});return}}catch(e){if(e&&e.name==='AbortError')return}
-fs.forEach((f,i)=>setTimeout(()=>{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)},i*400))};
-})();
+
 /* ---------- レンズ歪みの自動推定: 隣り合う画像の一致度が最も高くなる補正量を探す ---------- */
 async function estimateK(){const msg=$('#akm'),n=items.length;if(n<2){msg.textContent='2枚以上の画像を読み込んでください。';return}
 const lo=Math.max(2,+$('#ov0').value||8)/100,hi=Math.min(90,+$('#ov1').value||50)/100,pairs=[];for(let i=1;i<n&&pairs.length<3;i++)pairs.push([i-1,i]);
@@ -386,8 +391,6 @@ if(n>=2){const ax=m(PA,0),ay=m(PA,1),bx=m(PB,0),by=m(PB,1);let num=0,den=0;for(l
 s=Math.sqrt(den/n)>=120?Math.min(2,Math.max(.5,num/den)):s;tx=ax-s*bx;ty=ay-s*by}else{tx=PA[0][0]-s*PB[0][0];ty=PA[0][1]-s*PB[0][1]}
 const res=PA.map((p,k)=>Math.hypot(p[0]-(s*PB[k][0]+tx),p[1]-(s*PB[k][1]+ty)));return{s,tx,ty,res,rms:Math.sqrt(res.reduce((q,r)=>q+r*r,0)/n)}}
 const PKOPEN=[];
-/* クリック位置の周辺(半径 約1.2%幅、最低30px)にある木口円を局所検出して、円の中心に吸着する。見つからなければ null */
-function snapLog(src,x,y){try{const R0=Math.max(30,src.width*.012),Rw=Math.round(Math.max(160,src.width*.08)),cx0=Math.max(0,Math.round(x-Rw)),cy0=Math.max(0,Math.round(y-Rw)),cw=Math.min(src.width,Math.round(x+Rw))-cx0,ch=Math.min(src.height,Math.round(y+Rw))-cy0;if(cw<60||ch<60)return null;const cc=document.createElement('canvas');cc.width=cw;cc.height=ch;cc.getContext('2d').drawImage(src,cx0,cy0,cw,ch,0,0,cw,ch);const g0=GNR.slice();let out=[];try{out=detectCanvas(cc,1).out}finally{GNR=g0}let best=null,bd=1e9;for(const o of out){const d=Math.hypot(o.x+cx0-x,o.y+cy0-y);if(d<=Math.max(R0,o.r*.9)&&d<bd){bd=d;best=o}}return best?{x:best.x+cx0,y:best.y+cy0,r:best.r}:null}catch(e){return null}}
 function pointPicker(i,mv,a,b,c,pn,box){if(box.firstChild){box.innerHTML='';return}
 const A=items[i-1].c,B=items[i].c,w0=A.width,h0=A.height,PA=[],PB=[],COL=['#e53935','#1e88e5','#43a047','#fb8c00','#8e24aa','#00acc1'],s0=mv.s||1,MODEL={translate:'移動のみ',scale:'拡大・移動',similarity:'拡大・回転',affine:'斜め補正(アフィン)',homography:'あおり補正(射影)'};const msg=document.createElement('div');msg.style.cssText='margin:4px 0;font-size:14px';
 const mkv=(src,side)=>{const cw=Math.round(src.width*.75),x0=side==='A'?src.width-cw:0,k0=400/cw,wrap=document.createElement('div');wrap.style.cssText='overflow:auto;max-height:60vh;max-width:100%;width:420px;border:1px solid var(--line);flex:0 1 420px';
@@ -439,8 +442,8 @@ function ovDrawB(ctx,Bs,Bw,Bh,H){const k=Bs.width/Bw,proj=Math.abs(H[6])>1e-9||M
 if(!proj){ctx.save();ctx.transform(H[0]/H[8],H[3]/H[8],H[1]/H[8],H[4]/H[8],H[2]/H[8],H[5]/H[8]);ctx.drawImage(Bs,0,0,Bw,Bh);ctx.restore();return}
 const N=10,P=[];for(let j=0;j<=N;j++)for(let i=0;i<=N;i++){const x=i*Bw/N,y=j*Bh/N;P.push({s:[x*k,y*k],d:ap(H,x,y)})}
 for(let j=0;j<N;j++)for(let i=0;i<N;i++){const a=P[j*(N+1)+i],b=P[j*(N+1)+i+1],c=P[(j+1)*(N+1)+i],d=P[(j+1)*(N+1)+i+1];ovTri(ctx,Bs,a,b,c);ovTri(ctx,Bs,b,d,c)}}
-/* 重複領域(ROI)だけで、明るさ正規化 + 木口ランドマーク + IRLS射影変換を計算する。H0: 現在の B→A */
-async function roiMatch(A,B,H0){const cs=[[0,0],[B.width,0],[B.width,B.height],[0,B.height]].map(p=>ap(H0,p[0],p[1])),x0=Math.max(0,Math.floor(Math.min(...cs.map(p=>p[0])))),x1=Math.min(A.width,Math.ceil(Math.max(...cs.map(p=>p[0])))),y0=Math.max(0,Math.floor(Math.min(...cs.map(p=>p[1])))),y1=Math.min(A.height,Math.ceil(Math.max(...cs.map(p=>p[1]))));
+/* 重複領域(ROI)だけで、明るさ正規化 + 木口ランドマーク + 変換(チェック時のみあおり補正)を計算する。H0: 現在の B→A */
+async function roiMatch(A,B,H0,usePersp){const cs=[[0,0],[B.width,0],[B.width,B.height],[0,B.height]].map(p=>ap(H0,p[0],p[1])),x0=Math.max(0,Math.floor(Math.min(...cs.map(p=>p[0])))),x1=Math.min(A.width,Math.ceil(Math.max(...cs.map(p=>p[0])))),y0=Math.max(0,Math.floor(Math.min(...cs.map(p=>p[1])))),y1=Math.min(A.height,Math.ceil(Math.max(...cs.map(p=>p[1]))));
 if(x1-x0<80||y1-y0<80)return{err:'左右の画像がほとんど重なっていません。先に、ドラッグで重ねてください。'};
 const Hi=inv3(H0),bc=[[x0,y0],[x1,y0],[x1,y1],[x0,y1]].map(p=>ap(Hi,p[0],p[1])),bx0=Math.max(0,Math.floor(Math.min(...bc.map(p=>p[0])))),bx1=Math.min(B.width,Math.ceil(Math.max(...bc.map(p=>p[0])))),by0=Math.max(0,Math.floor(Math.min(...bc.map(p=>p[1])))),by1=Math.min(B.height,Math.ceil(Math.max(...bc.map(p=>p[1]))));
 if(bx1-bx0<80||by1-by0<80)return{err:'重なりが小さすぎます。'};
@@ -450,8 +453,8 @@ const SA0=A.__circ||(A.__circ=circlesOf(A,EX[0]));await pause();const SB0=B.__ci
 const ins=(S,xa,ya,xb,yb)=>({...S,cs:S.cs.filter(o=>{const X=o.x/S.k,Y=o.y/S.k;return X>=xa&&X<=xb&&Y>=ya&&Y<=yb})}),SA=ins(SA0,x0,y0,x1,y1),SB=ins(SB0,bx0,by0,bx1,by1);
 if(SA.cs.length<4||SB.cs.length<4)return{err:'重複領域に木口が少なすぎます。木口がはっきり写る範囲を重ねてください。'};
 const r=ransacFit(SA,SB,.02,.98,A.width,A.height);if(!r)return{err:'重複領域から、対応点を十分に見つけられませんでした(木口がはっきり写る範囲を重ねてください)。'};
-const PA=r.pts.map(p=>[p[0],p[1]]),PB=r.pts.map(p=>[p[2],p[3]]),f=PA.length>=4?fitModels(PA,PB,1,A.width,B.height,true):null;
-let H=r.H,model=r.model||'similarity';if(f&&f.H){const q=f.H[8]||1,s=Math.sqrt(Math.abs((f.H[0]/q)*(f.H[4]/q)-(f.H[1]/q)*(f.H[3]/q)));if(s>=.75&&s<=1.35&&Math.abs(f.H[6]/q)<=.15/B.width&&Math.abs(f.H[7]/q)<=.15/B.height){H=f.H;model=f.model}}
+const PA=r.pts.map(p=>[p[0],p[1]]),PB=r.pts.map(p=>[p[2],p[3]]),f=(usePersp&&PA.length>=4)?fitModels(PA,PB,1,A.width,B.height,true):null;
+let H=r.H,model=r.model||'similarity';if(f&&f.H){const q=f.H[8]||1,s=Math.sqrt(Math.abs((f.H[0]/q)*(f.H[4]/q)-(f.H[1]/q)*(f.H[3]/q)));if(s>=.25&&s<=4.0&&Math.abs(f.H[6]/q)<=.15/B.width&&Math.abs(f.H[7]/q)<=.15/B.height){H=f.H;model=f.model}}
 return{H,model,n:PA.length,pts:PA.map((p,k)=>[p[0],p[1],PB[k][0],PB[k][1]])}}
 /* モーダルを開き、決定で mv(MAN[i])に書き込んで true、キャンセルで false を返す(awaitできる) */
 function openOverlay(i,mv,ui,banner){return new Promise(resolve=>{for(const k of[i-1,i]){const it=items[k];if(it&&it.rawc&&it.c!==it.rawc){it.c=it.rawc;it.rcOut=it.c}}
@@ -461,9 +464,9 @@ if(!mv.pin&&mv.pts&&mv.pts.length>=2){const f0=fitModels(mv.pts.map(p=>[p[0],p[1
 const ov=document.createElement('div');ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;display:flex;align-items:center;justify-content:center;padding:10px';
 const pn=document.createElement('div');pn.style.cssText='background:var(--panel,#fff);color:var(--ink,#16211e);border-radius:10px;padding:10px 14px;max-width:1040px;width:100%;max-height:96vh;overflow:auto';
 pn.innerHTML=`<div style="font-weight:900;font-size:16px;margin-bottom:6px">${i}枚目 → ${i+1}枚目: 重ねて合わせる(半透明)</div><div style="font-size:14.5px;color:var(--ink,#16211e);background:rgba(13,122,107,.1);border-left:4px solid var(--acc,#0d7a6b);padding:6px 10px;border-radius:4px;margin-bottom:6px;line-height:1.6"><b style="color:var(--acc,#0d7a6b)">左ドラッグ</b>＝移動 ／ <b style="color:var(--acc,#0d7a6b)">ホイール</b>＝拡大縮小 ／ <b style="color:var(--acc,#0d7a6b)">右ドラッグ(Shift+ドラッグ)</b>＝3軸回転(左右・上下) ／ <b style="color:var(--acc,#0d7a6b)">Shift+ホイール</b>＝傾き回転</div>
-<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px"><button data-k="au" style="padding:8px 14px;font-size:14.5px;font-weight:900;border:2px solid var(--acc,#0d7a6b);background:rgba(13,122,107,.12);color:var(--acc,#0d7a6b);border-radius:4px;cursor:pointer">🎯 重複領域で自動位置合わせ</button><button data-k="ts" style="border:1px solid var(--acc);color:var(--ink);background:transparent">この2枚で試し合成</button><button class="go" data-k="ok">この位置で決定</button><button data-k="rr">位置・回転を初期に戻す</button><button data-k="no">キャンセル(合成中止)</button></div><div data-k="msg" style="margin-bottom:6px;font-size:14px;min-height:20px">${banner||''}</div><div data-k="pv"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px"><button data-k="au" style="padding:8px 14px;font-size:14.5px;font-weight:900;border:2px solid var(--acc,#0d7a6b);background:rgba(13,122,107,.12);color:var(--acc,#0d7a6b);border-radius:4px;cursor:pointer">🎯 重複領域で自動位置合わせ</button><label style="font-size:13.5px;cursor:pointer" title="通常はOFF推奨。斜め撮影で大きくズレるときだけON"><input type="checkbox" data-k="ps"${mv.persp?' checked':''}> あおり補正も使う</label><button data-k="ts" style="border:1px solid var(--acc);color:var(--ink);background:transparent">この2枚で試し合成</button><button class="go" data-k="ok">この位置で決定</button><button data-k="rr">位置・回転を初期に戻す</button><button data-k="no">キャンセル(合成中止)</button></div><div data-k="msg" style="margin-bottom:6px;font-size:14px;min-height:20px">${banner||''}</div><div data-k="pv"></div>
 <div style="position:relative;width:100%;background:#000"><canvas style="width:100%;max-width:100%;background:#000;touch-action:none;cursor:grab;display:block"></canvas><div style="position:absolute;right:8px;top:8px;z-index:3;display:flex;gap:4px"><button type="button" data-k="zi" style="min-width:34px;height:30px;font-weight:700;border:1px solid var(--line,#ccc);background:var(--panel,#fff);color:var(--ink,#16211e);border-radius:4px;cursor:pointer" title="表示を拡大(合成倍率は変わりません)">＋</button><button type="button" data-k="zo" style="min-width:34px;height:30px;font-weight:700;border:1px solid var(--line,#ccc);background:var(--panel,#fff);color:var(--ink,#16211e);border-radius:4px;cursor:pointer" title="表示を縮小">−</button><button type="button" data-k="zf" style="height:30px;padding:0 8px;font-size:12px;font-weight:700;border:1px solid var(--line,#ccc);background:var(--panel,#fff);color:var(--ink,#16211e);border-radius:4px;cursor:pointer" title="表示を全体に戻す">全体</button></div></div>
-<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:8px 0;font-size:14px"><label>透過 <input type="range" min="0" max="100" value="50" data-k="al"> <span data-k="alv">50%</span></label><label>倍率 <input type="range" min="50" max="150" value="100" data-k="sc"> <span data-k="scv">100%</span></label><label>傾き <input type="range" min="-15" max="15" step="0.1" value="0" data-k="tl"> <span data-k="tlv">0°</span></label></div>
+<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:8px 0;font-size:14px"><label>透過 <input type="range" min="0" max="100" value="50" data-k="al"> <span data-k="alv">50%</span></label><label>倍率 <input type="range" min="25" max="300" value="100" data-k="sc"> <span data-k="scv">100%</span></label><label>傾き <input type="range" min="-15" max="15" step="0.1" value="0" data-k="tl"> <span data-k="tlv">0°</span></label></div>
 <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:4px 0 4px;font-size:14px;border-top:1px solid var(--line,#ccc);padding-top:6px"><b>3軸回転</b><label>回す画像 <select data-k="rt"><option value="b">右の画像</option><option value="a">左の画像</option></select></label><label title="Y軸まわり: 横に振った向きの違い">左右向き <input type="range" min="-30" max="30" step="0.1" value="0" data-k="yw"> <span data-k="ywv">0°</span></label><label title="X軸まわり: 見下ろし・見上げの違い">上下向き <input type="range" min="-25" max="25" step="0.1" value="0" data-k="pt"> <span data-k="ptv">0°</span></label><label title="Z軸まわり: 画像面内の傾き">傾き <input type="range" min="-15" max="15" step="0.1" value="0" data-k="rl"> <span data-k="rlv">0°</span></label></div>`;
 ov.appendChild(pn);document.body.appendChild(ov);const q=k=>pn.querySelector(`[data-k=${k}]`),cv=pn.querySelector('canvas'),ctx=cv.getContext('2d');
 cv.width=Math.min(1000,Math.max(320,innerWidth-60));cv.height=Math.min(Math.round(cv.width*.46),Math.max(220,Math.round(innerHeight*.46)));
@@ -484,14 +487,14 @@ cv.addEventListener('contextmenu',e=>e.preventDefault());
 cv.addEventListener('pointerdown',e=>{pts2.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts2.size===2){dr=null;const[a,b]=[...pts2.values()];pinch2={d:Math.hypot(a.x-b.x,a.y-b.y),cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};return}if(e.button===1||(e.button===0&&e.altKey)){e.preventDefault();dr={x:e.clientX,y:e.clientY,mode:'pan'};cv.style.cursor='all-scroll';try{cv.setPointerCapture(e.pointerId)}catch(_){}return}if(e.button===2||(e.button===0&&e.shiftKey)){e.preventDefault();dr={x:e.clientX,y:e.clientY,mode:'rot'};cv.style.cursor='move';try{cv.setPointerCapture(e.pointerId)}catch(_){}return}if(e.button!==0)return;dr={x:e.clientX,y:e.clientY,mode:'move'};cv.style.cursor='grabbing';try{cv.setPointerCapture(e.pointerId)}catch(_){}});
 cv.addEventListener('pointermove',e=>{if(pts2.has(e.pointerId))pts2.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts2.size===2&&pinch2){const[a,b]=[...pts2.values()],d=Math.hypot(a.x-b.x,a.y-b.y),cx=(a.x+b.x)/2,cy=(a.y+b.y)/2,r=cv.getBoundingClientRect(),f=cv.width/r.width;vx+=(cx-pinch2.cx)*f;vy+=(cy-pinch2.cy)*f;if(pinch2.d>0&&d>0)vZoom(d/pinch2.d,(cx-r.left)*f,(cy-r.top)*f);pinch2={d,cx,cy};return}if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;dr.x=e.clientX;dr.y=e.clientY;if(dr.mode==='pan'){const r=cv.getBoundingClientRect(),f=cv.width/r.width;vx+=dx*f;vy+=dy*f;redraw();return}if(dr.mode==='rot'){applyRot3(dx*.08,-dy*.08,0);return}const r=cv.getBoundingClientRect(),f=cv.width/r.width/zv;mv0(Tm(dx*f,dy*f))});
 const up=e=>{pts2.delete(e.pointerId);if(pts2.size<2)pinch2=null;dr=null;cv.style.cursor='grab'};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
-cv.addEventListener('wheel',e=>{e.preventDefault();if(e.ctrlKey||e.metaKey){const r=cv.getBoundingClientRect(),f=cv.width/r.width;vZoom(Math.exp(-e.deltaY*.0015),(e.clientX-r.left)*f,(e.clientY-r.top)*f);return}if(e.shiftKey||(dr&&dr.mode==='rot')||(e.buttons&2)){applyRot3(0,0,(e.deltaY>0?1:-1)*.2);return}const nm=Math.min(150,Math.max(50,lastM*Math.exp(-e.deltaY*.0015))),f=nm/lastM;lastM=nm;q('sc').value=nm;q('scv').textContent=Math.round(nm)+'%';const p=toW(e);mv0(Sc(f,p[0],p[1]))},{passive:false});
+cv.addEventListener('wheel',e=>{e.preventDefault();if(e.ctrlKey||e.metaKey){const r=cv.getBoundingClientRect(),f=cv.width/r.width;vZoom(Math.exp(-e.deltaY*.0015),(e.clientX-r.left)*f,(e.clientY-r.top)*f);return}if(e.shiftKey||(dr&&dr.mode==='rot')||(e.buttons&2)){applyRot3(0,0,(e.deltaY>0?1:-1)*.2);return}const nm=Math.min(300,Math.max(25,lastM*Math.exp(-e.deltaY*.0015))),f=nm/lastM;lastM=nm;q('sc').value=nm;q('scv').textContent=Math.round(nm)+'%';const p=toW(e);mv0(Sc(f,p[0],p[1]))},{passive:false});
 q('al').oninput=e=>{alpha=+e.target.value/100;q('alv').textContent=e.target.value+'%';redraw()};
 q('sc').oninput=e=>{const m=+e.target.value,f=m/lastM;lastM=m;q('scv').textContent=Math.round(m)+'%';const p=cB();mv0(Sc(f,p[0],p[1]))};
 q('tl').oninput=e=>{const t=+e.target.value;q('tlv').textContent=t.toFixed(1)+'°';const p=cB();mv0(Ro((t-lastT)*Math.PI/180,p[0],p[1]));lastT=t};
 AX.forEach((k,j)=>{q(k).oninput=e=>{const im=tgt==='a'?A:B,old=ANG[tgt].slice(),nw=old.slice();nw[j]=+e.target.value;ANG[tgt]=nw;q(k+'v').textContent=nw[j].toFixed(1)+'°';const M=mul3(ovRotHom(im.width,im.height,...old),inv3(ovRotHom(im.width,im.height,...nw)));if(tgt==='b')H=mul3(H,M);else HA=mul3(HA,M);dirty=true;redraw()}});
 q('rt').onchange=e=>{tgt=e.target.value;setAng(ANG[tgt])};
 q('rr').onclick=()=>{HA=[1,0,0,0,1,0,0,0,1];H=[1,0,wA*.65,0,1,0,0,0,1];ANG={a:[0,0,0],b:[0,0,0]};setAng([0,0,0]);autoPts=null;dirty=true;lastM=100;lastT=0;q('sc').value=100;q('scv').textContent='100%';q('tl').value=0;q('tlv').textContent='0°';q('msg').textContent='位置と回転を初期状態（重なり35%）に戻しました。ドラッグで重ねて調整してください。';redraw()};
-q('au').onclick=async()=>{const b=q('au'),m=q('msg');b.disabled=true;m.textContent='重複領域を解析中…(明るさ正規化 → 木口ランドマーク → 射影変換)';await pause();try{const Hcur=mul3(inv3(HA),H),w0=Hcur[8]||1,s0=Math.max(.75,Math.min(1.35,Math.sqrt(Math.abs((Hcur[0]/w0)*(Hcur[4]/w0)-(Hcur[1]/w0)*(Hcur[3]/w0))))),Hclean=[s0,0,Hcur[2]/w0,0,s0,Hcur[5]/w0,0,0,1];const r=await roiMatch(A,B,Hclean);if(r.err)m.textContent=r.err;else{H=r.H;HA=[1,0,0,0,1,0,0,0,1];ANG={a:[0,0,0],b:[0,0,0]};setAng([0,0,0]);autoPts=r.pts;dirty=false;lastM=100;lastT=0;q('sc').value=100;q('scv').textContent='100%';q('tl').value=0;q('tlv').textContent='0°';m.textContent=`自動で合わせました: 木口の対応 ${r.n}組・${{similarity:'拡大・回転',scale:'拡大・移動',translate:'移動',affine:'斜め補正',homography:'あおり補正(射影)'}[r.model]||r.model}。ドラッグで微調整や「この2枚で試し合成」ができます。`;redraw()}}catch(e){m.textContent='自動で合わせられませんでした: '+(e&&e.message||e)}b.disabled=false};
+q('au').onclick=async()=>{const b=q('au'),m=q('msg'),usePersp=!!q('ps').checked;b.disabled=true;m.textContent=usePersp?'重複領域を解析中…(明るさ正規化 → 木口ランドマーク → 射影変換)':'重複領域を解析中…(明るさ正規化 → 木口ランドマーク照合)';await pause();try{const Hcur=mul3(inv3(HA),H),w0=Hcur[8]||1,s0=Math.max(.25,Math.min(4.0,Math.sqrt(Math.abs((Hcur[0]/w0)*(Hcur[4]/w0)-(Hcur[1]/w0)*(Hcur[3]/w0))))),Hclean=[s0,0,Hcur[2]/w0,0,s0,Hcur[5]/w0,0,0,1];const r=await roiMatch(A,B,Hclean,usePersp);if(!r.err)mv.persp=usePersp;if(r.err)m.textContent=r.err;else{H=r.H;HA=[1,0,0,0,1,0,0,0,1];ANG={a:[0,0,0],b:[0,0,0]};setAng([0,0,0]);autoPts=r.pts;dirty=false;lastM=100;lastT=0;q('sc').value=100;q('scv').textContent='100%';q('tl').value=0;q('tlv').textContent='0°';m.textContent=`自動で合わせました: 木口の対応 ${r.n}組・${{similarity:'拡大・回転',scale:'拡大・移動',translate:'移動',affine:'斜め補正',homography:'あおり補正(射影)'}[r.model]||r.model}。ドラッグで微調整や「この2枚で試し合成」ができます。`;redraw()}}catch(e){m.textContent='自動で合わせられませんでした: '+(e&&e.message||e)}b.disabled=false};
 const commit=()=>{const Hr=mul3(inv3(HA),H),w=Hr[8];mv.H=Hr.slice();mv.model=(Math.abs(Hr[6])>1e-9||Math.abs(Hr[7])>1e-9)?'homography':'similarity';mv.pts=(autoPts&&!dirty)?autoPts.map(p=>p.slice()):null;mv.auto=false;mv.s=Math.sqrt(Math.abs(Hr[0]*Hr[4]-Hr[1]*Hr[3]))/w;mv.ov=(1-Hr[2]/w/wA)*100;mv.dy=Hr[5]/w;mv.pin=true;if(ui){ui.a.value=mv.ov.toFixed(1);ui.b.value=Math.round(mv.dy);ui.c.value=mv.s.toFixed(3);ui.pn.checked=true;if(ui.row&&ui.row._setSS)ui.row._setSS()}};
 q('ts').onclick=async()=>{const b=q('ts');b.disabled=true;commit();await testPair(i,q('pv'));b.disabled=false};
 const close=ok=>{if(raf)cancelAnimationFrame(raf);window.__ovCancel=null;ov.remove();resolve(ok)};window.__ovCancel=()=>{ABORT=true;close(false)};
@@ -693,9 +696,9 @@ const pa=SA.cs.map(o=>logFeat(SA,o)),pb=SB.cs.map(o=>logFeat(SB,o)),pairs=[];
 const medOf=fn=>a=>{const v=a.map(fn).sort((x,y)=>x-y);return v[v.length>>1]||1e-4};
 const mSh=medOf(q=>q.shSd)(pa),mShB=medOf(q=>q.shSd)(pb),ma=medOf(q=>q.sd)(pa),mb=medOf(q=>q.sd)(pb),rich=(v,m)=>Math.min(1.8,v/m);
 
-/* 1. ラフなRANSACで初期の重なりと1・2・3（上位シード）を特定 */
+/* 1. ラフなRANSACで初期の重なりと1・2・3（上位シード）を特定（異なる画像サイズ・メール縮小画像でも対応できるよう 0.25〜4.0倍まで許容） */
 for(const a of pa){if(a.o.x<SA.w*(1-hi)-2*SA.med)continue;const cand=[];
-  for(const b of pb){if(b.o.x>SB.w*hi+2*SB.med)continue;const rr=b.o.r/a.o.r;if(rr<.70||rr>1.42)continue;
+  for(const b of pb){if(b.o.x>SB.w*hi+2*SB.med)continue;const rr=b.o.r/a.o.r;if(rr<.25||rr>4.0)continue;
     const scS=dotv(a.sh,b.sh),scN=dotv(a.n,b.n),scW=dotv(a.w,b.w);
     const shRich=Math.min(rich(a.shSd,mSh),rich(b.shSd,mShB)),lm=Math.min(rich(a.sd,ma),rich(b.sd,mb));
     const sc=(.35*Math.max(0,scS)+.35*scN+.30*scW)*(.70+.30*Math.max(shRich,lm));
@@ -705,13 +708,14 @@ if(SA.cs.length<12||SB.cs.length<12){for(const q of cornerPairs(SA,SB,hi))pairs.
 if(pairs.length<4)return null;
 
 let seed=12345;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296},thr=Math.max(4,(thrK||1)*Math.min(SA.med,SB.med)),cwt=p=>(1-.25*((p.a.x/SA.w-.5)*2)**2)*(1-.25*((p.b.x/SB.w-.5)*2)**2),wsc=u=>u.reduce((a,p)=>a+Math.max(0,p.sc-.3)*cwt(p),0),lim=22*Math.PI/180;
-const inl=(co,si,tx,ty,s)=>{const u=[];for(const p of pairs){const X=co*p.b.x-si*p.b.y+tx,Y=si*p.b.x+co*p.b.y+ty,rr=p.b.r*s/p.a.r;if(Math.hypot(X-p.a.x,Y-p.a.y)<thr&&rr>.74&&rr<1.35)u.push(p)}u.sort((x,y)=>y.sc-x.sc);const ua=new Set,ub=new Set,o=[];for(const p of u){if(ua.has(p.a)||ub.has(p.b))continue;ua.add(p.a);ub.add(p.b);o.push(p)}return o};
-let best=null;for(let it=0;it<(iters||800);it++){const p=pairs[rnd()*pairs.length|0],q=pairs[rnd()*pairs.length|0];if(p.a===q.a||p.b===q.b)continue;const bx=q.b.x-p.b.x,by=q.b.y-p.b.y,ax=q.a.x-p.a.x,ay=q.a.y-p.a.y,db=Math.hypot(bx,by);if(db<Math.max(30,2*SB.med))continue;const s=Math.hypot(ax,ay)/db;let th=Math.atan2(ay,ax)-Math.atan2(by,bx);th=Math.atan2(Math.sin(th),Math.cos(th));if(s<.78||s>1.28||Math.abs(th)>lim)continue;const co=Math.cos(th)*s,si=Math.sin(th)*s,tx=p.a.x-(co*p.b.x-si*p.b.y),ty=p.a.y-(si*p.b.x+co*p.b.y),ov=(SA.w-tx)/SA.w;if(ov<.08||ov>.85)continue;
-  const u=inl(co,si,tx,ty,s),pri=Math.exp(-(Math.log(s)**2)/(2*.10*.10)-(th**2)/(2*.12*.12)),sf=u.length>=3?(.65+.35*silScore(SA,SB,co,si,tx,ty).f):1,ws=wsc(u)*pri*sf;if(!best||ws>best.ws)best={u,co,si,tx,ty,s,ws}}
+const inl=(co,si,tx,ty,s)=>{const u=[];for(const p of pairs){const X=co*p.b.x-si*p.b.y+tx,Y=si*p.b.x+co*p.b.y+ty,rr=p.b.r*s/p.a.r;if(Math.hypot(X-p.a.x,Y-p.a.y)<thr&&rr>.70&&rr<1.42)u.push(p)}u.sort((x,y)=>y.sc-x.sc);const ua=new Set,ub=new Set,o=[];for(const p of u){if(ua.has(p.a)||ub.has(p.b))continue;ua.add(p.a);ub.add(p.b);o.push(p)}return o};
+const expScale=SA.med/Math.max(1e-3,SB.med);
+let best=null;for(let it=0;it<(iters||800);it++){const p=pairs[rnd()*pairs.length|0],q=pairs[rnd()*pairs.length|0];if(p.a===q.a||p.b===q.b)continue;const bx=q.b.x-p.b.x,by=q.b.y-p.b.y,ax=q.a.x-p.a.x,ay=q.a.y-p.a.y,db=Math.hypot(bx,by);if(db<Math.max(20,1.5*SB.med))continue;const s=Math.hypot(ax,ay)/db;let th=Math.atan2(ay,ax)-Math.atan2(by,bx);th=Math.atan2(Math.sin(th),Math.cos(th));if(s<.25||s>4.0||Math.abs(th)>lim)continue;const co=Math.cos(th)*s,si=Math.sin(th)*s,tx=p.a.x-(co*p.b.x-si*p.b.y),ty=p.a.y-(si*p.b.x+co*p.b.y),ov=(SA.w-tx)/SA.w;if(ov<.08||ov>.85)continue;
+  const u=inl(co,si,tx,ty,s),pri=Math.exp(-(Math.log(s/expScale)**2)/(2*.22*.22)-(th**2)/(2*.12*.12)),sf=u.length>=3?(.65+.35*silScore(SA,SB,co,si,tx,ty).f):1,ws=wsc(u)*pri*sf;if(!best||ws>best.ws)best={u,co,si,tx,ty,s,ws}}
 if(!best)return null;{const nc=best.u.filter(p=>p.cr).length,nr=best.u.length-nc;if(best.u.length<4||(nr<3&&best.u.length<10))return null}
 
 /* 順番重み: ①(i=0) > ②(i=1) > ③(i=2)... と中心に近い早い順番の点ほど幾何学配置の基準として強く重みづけ */
-const fitSim2=list=>{let sw=0,mbx=0,mby=0,max=0,may=0;for(let i=0;i<list.length;i++){const p=list[i],w=1/(1+i*.18);sw+=w;mbx+=w*p.b.x;mby+=w*p.b.y;max+=w*p.a.x;may+=w*p.a.y}mbx/=sw;mby/=sw;max/=sw;may/=sw;let c1=0,c2=0,d=0;for(let i=0;i<list.length;i++){const p=list[i],w=1/(1+i*.18),x=p.b.x-mbx,y=p.b.y-mby,X=p.a.x-max,Y=p.a.y-may;c1+=w*(x*X+y*Y);c2+=w*(x*Y-y*X);d+=w*(x*x+y*y)}if(d<1e-6)return null;const co=c1/d,si=c2/d,s=Math.hypot(co,si),tx=max-(co*mbx-si*mby),ty=may-(si*mbx+co*mby);return(s>.78&&s<1.28&&Math.abs(Math.atan2(si,co))<lim)?{co,si,tx,ty,s}:null};
+const fitSim2=list=>{let sw=0,mbx=0,mby=0,max=0,may=0;for(let i=0;i<list.length;i++){const p=list[i],w=1/(1+i*.18);sw+=w;mbx+=w*p.b.x;mby+=w*p.b.y;max+=w*p.a.x;may+=w*p.a.y}mbx/=sw;mby/=sw;max/=sw;may/=sw;let c1=0,c2=0,d=0;for(let i=0;i<list.length;i++){const p=list[i],w=1/(1+i*.18),x=p.b.x-mbx,y=p.b.y-mby,X=p.a.x-max,Y=p.a.y-may;c1+=w*(x*X+y*Y);c2+=w*(x*Y-y*X);d+=w*(x*x+y*y)}if(d<1e-6)return null;const co=c1/d,si=c2/d,s=Math.hypot(co,si),tx=max-(co*mbx-si*mby),ty=may-(si*mbx+co*mby);return(s>.25&&s<4.0&&Math.abs(Math.atan2(si,co))<lim)?{co,si,tx,ty,s}:null};
 let tr={co:best.co,si:best.si,tx:best.tx,ty:best.ty,s:best.s};
 {const f0=fitSim2(best.u);if(f0)tr=f0}
 
@@ -890,21 +894,6 @@ if(d<.82*big){P.push([1.0,a,b]);continue}
 const rr=A.r/B.r;if(rr<.7||rr>1.43||Math.abs(A.y-B.y)>.4*Math.min(A.r,B.r))continue;
 const close=d<=.75*(A.r+B.r),pa=patch(oa,A),pb=patch(ob,B),v=pa&&pb?ncc(pa,pb):-1;if(v>=.65||close)P.push([close?Math.max(v,.99):v,a,b])}
 P.sort((p,q)=>q[0]-p[0]);const used=new Set();let n=0;for(const[,a,b]of P){if(used.has(a)||used.has(b))continue;used.add(a);used.add(b);const drop=margin(ow_[a],CIR[a])>=margin(ow_[b],CIR[b])?CIR[b]:CIR[a];drop.dup=true;n++}return n}
-/*SM-BEGIN*/
-/* ---------- 最適ハードシーム(動的計画法)。重なり領域を縦横1/4のグリッドにして最小コスト経路を求め、描画時に線形補間する ---------- */
-/* cost: gw×gh。各行1セルずつ選び、隣の行へは ±2 セルまで移れる。経路(各行の列)を返す */
-function seamPath(cost,gw,gh){const dp=new Float32Array(gw*gh),bk=new Int8Array(gw*gh);for(let x=0;x<gw;x++)dp[x]=cost[x];
-for(let y=1;y<gh;y++)for(let x=0;x<gw;x++){let best=1e30,bb=0;for(let b=-2;b<=2;b++){const px=x+b;if(px<0||px>=gw)continue;const v=dp[(y-1)*gw+px]+.4*Math.abs(b);if(v<best){best=v;bb=b}}dp[y*gw+x]=best+cost[y*gw+x];bk[y*gw+x]=bb}
-let bx=0,bv=1e30;for(let x=0;x<gw;x++)if(dp[(gh-1)*gw+x]<bv){bv=dp[(gh-1)*gw+x];bx=x}const path=new Int16Array(gh);for(let y=gh-1;y>=0;y--){path[y]=bx;bx+=bk[y*gw+bx]}return path}
-/* 円の保護: 左右どちらかで検出された木口円の内部(0.9R)は通さない。片方の画像にしか見えていない丸太は、それが見えている側の画像から丸ごと採用されるよう、反対側へ線を寄せる。
-   ci/cj: 左/右の画像の円(x,y,r は出力座標ピクセル)。covI/covJ(c): その円の中心を相手の画像が写しているか */
-function circPenalty(cost,gw,gh,gx0,gy0,ci,cj,covJ,covI){const pen=(c,side)=>{const R=c.r,xa=Math.floor((c.x-R)/4)-gx0,xb=Math.ceil((c.x+R)/4)-gx0,ya=Math.floor((c.y-R)/4)-gy0,yb=Math.ceil((c.y+R)/4)-gy0;for(let gy=Math.max(0,ya);gy<=Math.min(gh-1,yb);gy++)for(let gx=Math.max(0,side?xa-4000:xa);gx<=Math.min(gw-1,side?xb+4000:xb);gx++){const X=(gx+gx0)*4+2,Y=(gy+gy0)*4+2;if(side===0){if(Math.hypot(X-c.x,Y-c.y)<.9*R)cost[gy*gw+gx]+=1e6}else if(Math.abs(Y-c.y)<R){if(side<0&&X<c.x)cost[gy*gw+gx]+=3000;if(side>0&&X>c.x)cost[gy*gw+gx]+=3000}}};
-const one=(c,others)=>!others.some(o=>Math.hypot(o.x-c.x,o.y-c.y)<=.75*(o.r+c.r));
-for(const c of ci.concat(cj))pen(c,0);
-for(const c of ci)if(covJ(c)&&one(c,cj))pen(c,-1); /* 左の画像にだけ見える → 線は円より右を通す */
-for(const c of cj)if(covI(c)&&one(c,ci))pen(c,1);  /* 右の画像にだけ見える → 線は円より左を通す */
-return cost}
-/*SM-END*/
 /* 隣り合う画像の組(i,i+1)ごとにシーム X(出力ピクセル)を行ごとに返す。全体回転の影響を受けないよう、まずi枚目を水平基準とした2枚ペア座標でシームを求め、全体座標へ写す */
 function buildLogSplitSeamCore(o,i,Cs,fwdW){const{items,T,x0,y0,sc,W,H}=o,j=i+1,OWh=Math.ceil(H/4),bbox=k=>{const c=items[k].c;let a=1e9,b=-1e9,e=1e9,f=-1e9;for(const[x,y]of[[0,0],[c.width,0],[c.width,c.height],[0,c.height]]){const p=ap(T[k],x,y),X=(p[0]-x0)*sc,Y=(p[1]-y0)*sc;a=Math.min(a,X);b=Math.max(b,X);e=Math.min(e,Y);f=Math.max(f,Y)}return[a,b,e,f]},bi=bbox(i),bj=bbox(j);
 const xl=Math.max(bi[0],bj[0]),xr=Math.min(bi[1],bj[1]),yt=Math.max(bi[2],bj[2]),yb=Math.min(bi[3],bj[3]);if(xr-xl<24||yb-yt<24)return null;
@@ -965,14 +954,27 @@ for(let i=0;i<n;i++){const c=items[i].c,w=c.width,h=c.height,t=T[i],Hi=inv3(t);
 let bx0=1e9,bx1=-1e9,by0=1e9,by1=-1e9;for(const[x,y]of[[0,0],[w,0],[w,h],[0,h]]){const p=ap(t,x,y),X=(p[0]-x0)*sc,Y=(p[1]-y0)*sc;bx0=Math.min(bx0,X);bx1=Math.max(bx1,X);by0=Math.min(by0,Y);by1=Math.max(by1,Y)}
 const fl=FL[i],pf=PF[i],pad=(fl||pf)?Math.ceil(60*sc):0,aA=i?T[i-1][0]/T[i-1][8]:1,xa=Math.max(cx,Math.floor(bx0)-pad),xb=Math.min(cx+cw-1,Math.ceil(bx1)+pad);if(xa>xb)continue;
 const ul=(i>0?((MANv[i]&&MANv[i].trB)||0):0)/100*w,ur=w-(i<n-1?((MANv[i+1]&&MANv[i+1].trA)||0):0)/100*w,d=c.getContext('2d').getImageData(0,0,w,h).data,gi=G[i],oi=OO[i]||0,yb0=Math.max(0,Math.floor(by0)-pad),yb1=Math.min(H-1,Math.ceil(by1)+pad),fm=flareMap(c);
-for(let Y=yb0;Y<=yb1;Y++){const wy0=Y/sc+y0,sl=SEAM&&i>0?seamAt(SEAM[i-1],Y):NaN,sr=SEAM&&i<n-1?seamAt(SEAM[i],Y):NaN,ga=i>0&&sl===sl?G[i-1]/gi-1:0,gb=i<n-1&&sr===sr?G[i+1]/gi-1:0,GL=Math.max(150,W*.08);
+const h0=Hi[0],h1=Hi[1],h2=Hi[2],h3=Hi[3],h4=Hi[4],h5=Hi[5],h6=Hi[6],h7=Hi[7],h8=Hi[8],w4=w*4,hasWarp=!!(fl||pf),GL=Math.max(150,W*.08),invGL=1/GL;
+for(let Y=yb0;Y<=yb1;Y++){const wy0=Y/sc+y0,sl=SEAM&&i>0?seamAt(SEAM[i-1],Y):NaN,sr=SEAM&&i<n-1?seamAt(SEAM[i],Y):NaN,hasSl=sl===sl,hasSr=sr===sr,ga=i>0&&hasSl?.5*(G[i-1]/gi-1):0,gb=i<n-1&&hasSr?.5*(G[i+1]/gi-1):0,rowOff=(Y>>2)*OWw,yBase=(Y*cw-cx)*4;
 for(let X=xa;X<=xb;X++){let wx=X/sc+x0,wy=wy0;
-if(fl||pf){const q0=Hi[6]*wx+Hi[7]*wy+Hi[8],u0=(Hi[0]*wx+Hi[1]*wy+Hi[2])/q0,v0=(Hi[3]*wx+Hi[4]*wy+Hi[5])/q0;
+if(hasWarp){const q0=h6*wx+h7*wy+h8,u0=(h0*wx+h1*wy+h2)/q0,v0=(h3*wx+h4*wy+h5)/q0;
 if(pf){pf(u0,v0);wx-=aA*FO[0];wy-=aA*FO[1]}else if(wx<fl.ew){const g=wx<=fl.sw?1:(fl.ew-wx)/(fl.ew-fl.sw+1e-6);flowAt(fl,u0/fl.rat,v0/fl.rat);wx-=g*aA*fl.rat*FO[0];wy-=g*aA*fl.rat*FO[1]}}
-const q=Hi[6]*wx+Hi[7]*wy+Hi[8];if(!(q>0))continue;const u=(Hi[0]*wx+Hi[1]*wy+Hi[2])/q,v=(Hi[3]*wx+Hi[4]*wy+Hi[5])/q;if(u<ul||u>=ur-1||v<0||v>=h-1)continue;if(d[(((v|0)*w+(u|0))<<2)+3]<128)continue;
-const iv=v|0,fv=v-iv,wv=Math.min(v,h-1-v)+1,iu=u|0,fu=u-iu,k=(iv*w+iu)*4,wt=Math.pow((Math.min(u-ul,ur-1-u)+1)*wv,1.5),o2=(Y*cw+X-cx)*4;
-const fac=1+(ga?.5*ga*Math.exp(-Math.abs(X-sl)/GL):0)+(gb?.5*gb*Math.exp(-Math.abs(X-sr)/GL):0),bl=ch=>d[k+ch]*(1-fu)*(1-fv)+d[k+4+ch]*fu*(1-fv)+d[k+w*4+ch]*(1-fu)*fv+d[k+w*4+4+ch]*fu*fv,sm=ch=>gi*fac*(fm?flareAdj(fm,w,h,u,v,bl(ch),.8):bl(ch))+oi;
-if(HARD){const stp=STAMP?STAMP[(Y>>2)*OWw+(X>>2)]:-1;if(stp>=0&&stp!==i)continue;const ew=stp===i?wt+2e18:(SEAM&&(i===0||!(X<sl))&&(i===n-1||X<sr)?wt+1e18:wt);if(ew>acc[o2+3]){for(let ch=0;ch<3;ch++)acc[o2+ch]=sm(ch);acc[o2+3]=ew;OW[(Y>>2)*OWw+(X>>2)]=i}}else{for(let ch=0;ch<3;ch++)acc[o2+ch]+=sm(ch)*wt;acc[o2+3]+=wt}}}}
+const q=h6*wx+h7*wy+h8;if(!(q>0))continue;const u=(h0*wx+h1*wy+h2)/q,v=(h3*wx+h4*wy+h5)/q;if(u<ul||u>=ur-1||v<0||v>=h-1)continue;
+const iv=v|0,iu=u|0,k=(iv*w+iu)<<2;if(d[k+3]<128)continue;
+const o2=yBase+(X<<2);
+if(HARD){const stp=STAMP?STAMP[rowOff+(X>>2)]:-1;if(stp>=0&&stp!==i)continue;
+const wt0=((u-ul<ur-1-u?u-ul:ur-1-u)+1)*((v<h-1-v?v:h-1-v)+1),wt=wt0*Math.sqrt(wt0);
+const ew=stp===i?wt+2e18:(SEAM&&(i===0||!(X<sl))&&(i===n-1||X<sr)?wt+1e18:wt);if(!(ew>acc[o2+3]))continue;
+const fv=v-iv,fu=u-iu,w00=(1-fu)*(1-fv),w10=fu*(1-fv),w01=(1-fu)*fv,w11=fu*fv,k1=k+4,k2=k+w4,k3=k2+4;
+const fac=1+(ga?ga*Math.exp(-Math.abs(X-sl)*invGL):0)+(gb?gb*Math.exp(-Math.abs(X-sr)*invGL):0),gf=gi*fac;
+if(fm){for(let ch=0;ch<3;ch++)acc[o2+ch]=gf*flareAdj(fm,w,h,u,v,d[k+ch]*w00+d[k1+ch]*w10+d[k2+ch]*w01+d[k3+ch]*w11,.8)+oi}
+else{acc[o2]=gf*(d[k]*w00+d[k1]*w10+d[k2]*w01+d[k3]*w11)+oi;acc[o2+1]=gf*(d[k+1]*w00+d[k1+1]*w10+d[k2+1]*w01+d[k3+1]*w11)+oi;acc[o2+2]=gf*(d[k+2]*w00+d[k1+2]*w10+d[k2+2]*w01+d[k3+2]*w11)+oi}
+acc[o2+3]=ew;OW[rowOff+(X>>2)]=i}
+else{const wt0=((u-ul<ur-1-u?u-ul:ur-1-u)+1)*((v<h-1-v?v:h-1-v)+1),wt=wt0*Math.sqrt(wt0),fv=v-iv,fu=u-iu,w00=(1-fu)*(1-fv),w10=fu*(1-fv),w01=(1-fu)*fv,w11=fu*fv,k1=k+4,k2=k+w4,k3=k2+4;
+const fac=1+(ga?ga*Math.exp(-Math.abs(X-sl)*invGL):0)+(gb?gb*Math.exp(-Math.abs(X-sr)*invGL):0),gf=gi*fac;
+if(fm){for(let ch=0;ch<3;ch++)acc[o2+ch]+=(gf*flareAdj(fm,w,h,u,v,d[k+ch]*w00+d[k1+ch]*w10+d[k2+ch]*w01+d[k3+ch]*w11,.8)+oi)*wt}
+else{acc[o2]+=(gf*(d[k]*w00+d[k1]*w10+d[k2]*w01+d[k3]*w11)+oi)*wt;acc[o2+1]+=(gf*(d[k+1]*w00+d[k1+1]*w10+d[k2+1]*w01+d[k3+1]*w11)+oi)*wt;acc[o2+2]+=(gf*(d[k+2]*w00+d[k1+2]*w10+d[k2+2]*w01+d[k3+2]*w11)+oi)*wt}
+acc[o2+3]+=wt}}}}
 const id=ctx.createImageData(cw,H);for(let p=0;p<cw*H;p++){const a=acc[p*4+3],q=HARD?1:a;if(a>0){id.data[p*4]=acc[p*4]/q;id.data[p*4+1]=acc[p*4+1]/q;id.data[p*4+2]=acc[p*4+2]/q;id.data[p*4+3]=255}}
 ctx.putImageData(id,cx,0)}return{owner:OW,ow:OWw,oh:OWh,seams:SEAM}}
 
@@ -1390,21 +1392,28 @@ function vwApply(){const cv=$('#cv');if(!cv||!BASE)return;const[W,H]=vwBox(),w=B
 VW.x=w>W?Math.min(0,Math.max(W-w,VW.x)):(W-w)/2;VW.y=h>H?Math.min(0,Math.max(H-h,VW.y)):(H-h)/2;
 vwSchedule()}
 function vwFit(){const cv=$('#cv');if(!cv||!BASE)return;const[W,H]=vwBox();VW.z0=Math.min(W/BASE.width,H/BASE.height);VW.z=VW.z0;VW.x=VW.y=0;vwApply()}
-function vwZoom(f,mx,my){const zmax=Math.max(8,4*(OUT&&BASE?OUT.width/BASE.width:1)),z=Math.min(zmax,Math.max(VW.z0,VW.z*f)),r=z/VW.z;VW.x=mx-(mx-VW.x)*r;VW.y=my-(my-VW.y)*r;VW.z=z;vwApply()}
-{const cw=$('#cw'),rect=()=>cw.getBoundingClientRect(),mid=()=>{const[W,H]=vwBox();return[W/2,H/2]};
+function vwZoom(f,mx,my){const zmax=MOBILE?Math.max(4.5,2.5*(OUT&&BASE?OUT.width/BASE.width:1)):Math.max(8,4*(OUT&&BASE?OUT.width/BASE.width:1)),z=Math.min(zmax,Math.max(VW.z0,VW.z*f)),r=z/VW.z;VW.x=mx-(mx-VW.x)*r;VW.y=my-(my-VW.y)*r;VW.z=z;vwApply()}
+{const cw=$('#cw'),rect=()=>cw.getBoundingClientRect(),mid=()=>{const[W,H]=vwBox();return[W/2,H/2]};let lastTapT=0,lastTapX=0,lastTapY=0,pendV=-1;
 cw.addEventListener('pointermove',e=>{if(PT.has(e.pointerId)||e.pointerType==='touch'||!BASE)return;const b=cw.getBoundingClientRect(),px=(e.clientX-b.left-VW.x)/VW.z,py=(e.clientY-b.top-VW.y)/VW.z,md=document.querySelector('input[name=md]:checked').value;if(md==='area'){const vi=pickPolyV(px,py),ei=vi<0?pickPolyE(px,py):-1;if(vi!==PHOVER||ei!==PEHOVER){PHOVER=vi;PEHOVER=ei;cw.style.cursor=vi>=0?'grab':(ei>=0?'copy':'crosshair');ovSchedule()}return}cw.style.cursor='crosshair';GHOST={x:px,y:py,r:fitRadius(px,py)};vwSchedule()});
 cw.addEventListener('pointerleave',()=>{GHOST=null;PHOVER=-1;PEHOVER=-1;if(BASE)vwSchedule()});
 document.addEventListener('wheel',e=>{if(e.target&&e.target.closest&&e.target.closest('#cw'))e.preventDefault()},{passive:false,capture:true});
 cw.addEventListener('wheel',e=>{if(e.shiftKey&&!RDOWN&&!e.altKey&&document.querySelector('input[name=md]:checked').value!=='area'&&document.querySelector('input[name=md]:checked').value!=='scale'&&GHOST){e.preventDefault();GHS=Math.min(2,Math.max(.4,GHS*Math.exp(-e.deltaY*.0012)));GHOST.r=fitRadius(GHOST.x,GHOST.y);vwSchedule();return}e.preventDefault();const tg=(RDOWN&&RTARGET)?RTARGET:(e.altKey?circleAt(e):null);if(tg){resizeCircle(tg,Math.exp(-e.deltaY*(e.shiftKey?.0006:.0014)));return}const b=rect();vwZoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)},{passive:false});
 cw.addEventListener('pointerdown',e=>{if(e.target.closest('.zb'))return;const md=document.querySelector('input[name=md]:checked').value;if(e.button===2){e.preventDefault();if(md==='area'){const b=rect(),px=(e.clientX-b.left-VW.x)/VW.z,py=(e.clientY-b.top-VW.y)/VW.z,vi=pickPolyV(px,py);if(vi>=0){POLY.splice(vi,1);POLY_MANUAL=true;PHOVER=-1;PEHOVER=-1;clipCirToPoly(true);paint()}return}const t=circleAt(e);if(t){RDOWN=true;RTARGET=t;RLAST={x:e.clientX,y:e.clientY};RH=false;if(cw.setPointerCapture&&e.pointerId!=null)try{cw.setPointerCapture(e.pointerId)}catch(_){}}return}
-if(e.button===0&&md==='area'&&PT.size===0){const b=rect(),px=(e.clientX-b.left-VW.x)/VW.z,py=(e.clientY-b.top-VW.y)/VW.z,vi=pickPolyV(px,py);if(vi>=0){PDRAG=vi;POLY_MANUAL=true;cw.style.cursor='grabbing';try{cw.setPointerCapture(e.pointerId)}catch(_){}ovSchedule();return}}
-PT.set(e.pointerId,{x:e.clientX,y:e.clientY});cw.setPointerCapture(e.pointerId);
-if(PT.size===1)PAN={x:e.clientX,y:e.clientY,vx:VW.x,vy:VW.y,moved:false};else{if(PAN)PAN.moved=true;const[a,b]=[...PT.values()];PINCH={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
+pendV=-1;
+if(e.button===0&&md==='area'&&PT.size===0){const b=rect(),px=(e.clientX-b.left-VW.x)/VW.z,py=(e.clientY-b.top-VW.y)/VW.z,vi=pickPolyV(px,py);
+if(vi>=0){if(e.pointerType==='touch'){pendV=vi}else{PDRAG=vi;POLY_MANUAL=true;cw.style.cursor='grabbing';try{cw.setPointerCapture(e.pointerId)}catch(_){}ovSchedule();return}}}
+PT.set(e.pointerId,{x:e.clientX,y:e.clientY});try{cw.setPointerCapture(e.pointerId)}catch(_){}
+if(PT.size===1)PAN={x:e.clientX,y:e.clientY,vx:VW.x,vy:VW.y,moved:false};else{if(PAN)PAN.moved=true;pendV=-1;const[a,b]=[...PT.values()];PINCH={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
 cw.addEventListener('pointermove',e=>{if(PDRAG>=0){const b=rect();POLY[PDRAG]=[(e.clientX-b.left-VW.x)/VW.z,(e.clientY-b.top-VW.y)/VW.z];ovSchedule();return}if(!PT.has(e.pointerId))return;PT.set(e.pointerId,{x:e.clientX,y:e.clientY});
-if(PT.size===2&&PINCH){const[a,b]=[...PT.values()],d=Math.hypot(a.x-b.x,a.y-b.y),bb=rect();if(PINCH.d>0)vwZoom(d/PINCH.d,(a.x+b.x)/2-bb.left,(a.y+b.y)/2-bb.top);PINCH.d=d}
-else if(PT.size===1&&PAN){const dx=e.clientX-PAN.x,dy=e.clientY-PAN.y;if(!PAN.moved&&Math.hypot(dx,dy)>6)PAN.moved=true;if(PAN.moved){VW.x=PAN.vx+dx;VW.y=PAN.vy+dy;vwApply()}}});
+if(PT.size===2&&PINCH){pendV=-1;const[a,b]=[...PT.values()],d=Math.hypot(a.x-b.x,a.y-b.y),bb=rect();if(PINCH.d>0)vwZoom(d/PINCH.d,(a.x+b.x)/2-bb.left,(a.y+b.y)/2-bb.top);PINCH.d=d}
+else if(PT.size===1&&PAN){const dx=e.clientX-PAN.x,dy=e.clientY-PAN.y;if(!PAN.moved&&Math.hypot(dx,dy)>8){PAN.moved=true;pendV=-1}if(PAN.moved){VW.x=PAN.vx+dx;VW.y=PAN.vy+dy;vwApply()}}});
 const end=e=>{if(PDRAG>=0){PDRAG=-1;cw.style.cursor='grab';clipCirToPoly(true);paint();return}if(!PT.has(e.pointerId))return;const click=e.type==='pointerup'&&PAN&&!PAN.moved&&PT.size===1;PT.delete(e.pointerId);if(PT.size<2)PINCH=null;
-if(PT.size===1){const p=[...PT.values()][0];PAN={x:p.x,y:p.y,vx:VW.x,vy:VW.y,moved:true}}if(PT.size===0)PAN=null;if(click&&$('#cv'))onClick(e)};
+if(PT.size===1){const p=[...PT.values()][0];PAN={x:p.x,y:p.y,vx:VW.x,vy:VW.y,moved:true}}if(PT.size===0)PAN=null;
+if(click&&$('#cv')){
+  if(e.pointerType==='touch'){const now=performance.now();if(now-lastTapT<300&&Math.hypot(e.clientX-lastTapX,e.clientY-lastTapY)<36&&VW.z>VW.z0*1.15){lastTapT=0;vwFit();if(window.__toast)window.__toast('全体表示に戻しました',1600);return}lastTapT=now;lastTapX=e.clientX;lastTapY=e.clientY}
+  if(pendV>=0){POLY.splice(pendV,1);POLY_MANUAL=true;PHOVER=-1;PEHOVER=-1;clipCirToPoly(true);paint();pendV=-1;return}
+  onClick(e)
+}pendV=-1};
 cw.addEventListener('pointerup',end);cw.addEventListener('pointercancel',end);
 const rUp=e=>{if(e.button===2||e.type==='pointercancel'){RDOWN=false;RTARGET=null}};cw.addEventListener('pointerup',rUp);cw.addEventListener('pointercancel',rUp);window.addEventListener('blur',()=>{RDOWN=false;RTARGET=null});cw.addEventListener('pointerup',e=>{if(e.button===2)statSoon()});cw.addEventListener('contextmenu',e=>e.preventDefault());
 cw.addEventListener('pointermove',e=>{if(!(RDOWN&&RTARGET))return;if(!(e.buttons&2)){RDOWN=false;RTARGET=null;return}const dx=e.clientX-RLAST.x,dy=e.clientY-RLAST.y;if(dx||dy){RLAST={x:e.clientX,y:e.clientY};moveCircle(RTARGET,dx,dy)}});
@@ -1542,17 +1551,17 @@ const EX=n>1?expoStats(items.map(it=>it.c)):[];{const dk=EX.map((e,i)=>e.gamma<1
 /* 強い振り向き角・あおりの正面化: 画像ごとに木口の大きさの左右・上下の傾きを測り、大きい画像だけ、丸太面に正対した姿勢へ補正してから、位置合わせ・合成・カウントを行う。つなぎ目に射影の歪みが累積しない */
 const tiltWarn={};
 if($('#fz').checked){for(let i=0;i<n;i++){const it=items[i];if(!it.rawc||it.c!==it.rcOut)it.rawc=it.c;it.c=it.rawc;if((window.__inTest&&!window.__testFz)||(MAN[i]&&MAN[i].pin)||(MAN[i+1]&&MAN[i+1].pin)){it.rcOut=it.c;continue}st.textContent=`画像の向き(振り向き角・あおり)を調べています ${i+1}/${n}`;await pause();const S=circlesOf(it.c,EX[i]),tf=tiltFit(S);if(tf){it.c=rectifyCanvas(it.c,tf.h6(it.c.width),tf.h7(it.c.width,it.c.height));const pIdx=i===0?1:i;if(!window.__inTest&&n>1&&!(MAN[pIdx]&&MAN[pIdx].pin))tiltWarn[pIdx]=`${i+1}枚目: 丸太の大きさが左右 ×${tf.rh.toFixed(2)}・上下 ×${tf.rv.toFixed(2)} 違っていたため、正面向きに補正して自動合成しました。問題なければ「OK」、ズレていれば「ダメ（元画像で手動つなぎへ）」を選んでください。`;li(`${i+1}枚目: 丸太の大きさが、画像の左右で ×${tf.rh.toFixed(2)}・上下で ×${tf.rv.toFixed(2)} 違っていたので、正面向きに補正して解析します。`)}else it.c.__S=S;it.rcOut=it.c}}else for(const it of items)if(it.rawc){it.c=it.rawc;it.rcOut=it.c}
-for(let i=0;i<n;i++){st.textContent=`解析の準備中 ${i+1}/${n}`;setProg(8+7*(i/n),`解析の準備中 (${i+1}/${n})`);await pause();if(n>1&&!MANUAL&&!CONCAT)P.push(prep(trimCv(items[i].c,TR),{w0:176,col:true,ex:EX[i]}))}
+const getP=idx=>(P[idx]||(P[idx]=prep(trimCv(items[idx].c,TR),{w0:176,col:true,ex:EX[idx]})));
 
 
 const T=[[1,0,0,0,1,0,0,0,1]],HPAIR=[null],G=[1],FL=[],PF=[],PAR=false;let prevOv=null;const CIR=[],RSP=[];
-/* ペア変換 H から過剰な台形(射影)とスケール暴走だけを抑え、木口の位置合わせ精度(斜め・あおり)はそのまま維持する */
+/* ペア変換 H から過剰な台形(射影)とスケール暴走だけを抑え、異なる解像度の画像(0.25〜4.0倍)でも維持する */
 const cleanH=(H,wB,hB,pin)=>{const q=H[8]||1,a=H[0]/q,b=H[1]/q,tx=H[2]/q,c=H[3]/q,d=H[4]/q,ty=H[5]/q,h6=H[6]/q,h7=H[7]/q;
-const s=Math.sqrt(Math.max(1e-6,Math.abs(a*d-b*c)));if(!pin&&(s<.7||s>1.4))return null;
+const s=Math.sqrt(Math.max(1e-6,Math.abs(a*d-b*c)));if(!pin&&(s<.25||s>4.0))return null;
 const lim=pin?.6:.15,cl=(v,m)=>Math.max(-m,Math.min(m,v));
 return[a,b,tx,c,d,ty,cl(h6,lim/wB),cl(h7,lim/hB),1]};
 for(let i=1;i<n;i++){
-if(!window.__inTest&&tiltWarn[i]&&!(MAN[i]&&MAN[i].pin)){const wTxt=tiltWarn[i];delete tiltWarn[i];const pg=$('#prog'),wasProg=pg&&!pg.hidden;const ans=await confirmPairAuto(i,wTxt,[items[i-1],items[i]],[CIR[i-1],CIR[i]],[P[i-1],P[i]],[EX[i-1],EX[i]]);if(ans.act==='abort')throw new Error('ABORT');if(ans.act==='manual'){if(wasProg)pg.hidden=true;for(const k of[i-1,i]){const it=items[k];if(it&&it.rawc){it.c=it.rawc;it.rcOut=it.c}}P[i-1]=prep(trimCv(items[i-1].c,TR),{w0:176,col:true,ex:EX[i-1]});P[i]=prep(trimCv(items[i].c,TR),{w0:176,col:true,ex:EX[i]});MAN[i]=MAN[i]||{ov:5,dy:0,s:1,trA:0,trB:0};const ok=await openOverlay(i,MAN[i],null,`<span style="color:#c2410c;font-weight:700">元画像どうしで手動調整してください（調整後「この位置で決定」で全体合成へ進みます）。</span>`);if(wasProg)pg.hidden=false;if(!ok||!MAN[i].pin)throw new Error('ABORT');i--;continue}if(ans.act==='ok'&&ans.H){const Hc=cleanH(ans.H,items[i].c.width,items[i].c.height,true)||ans.H;const mv=MAN[i]=MAN[i]||{ov:5,dy:0,s:1,trA:0,trB:0};mv.H=Hc.slice();mv.pin=true;mv.auto=false;mv.model=ans.model||'similarity';if(ans.pts)mv.pts=ans.pts.map(p=>p.slice());HPAIR[i]=Hc;T.push(mul3(T[i-1],Hc));G.push(G[i-1]);if(ans.pts&&ans.pts.length>=3&&$('#pf').checked){RSP[i]=ans.pts;const pf=makePF(ans.pts,Hc,items[i].c.width);if(pf)PF[i]=pf}prevOv=(items[i-1].c.width-Hc[2]/Hc[8])/items[i-1].c.width;li(`${i}枚目→${i+1}枚目: 正面化＋自動合成の結果を承認して確定しました(重なり約${Math.round(prevOv*100)}%)`);continue}}
+if(!window.__inTest&&tiltWarn[i]&&!(MAN[i]&&MAN[i].pin)){const wTxt=tiltWarn[i];delete tiltWarn[i];const pg=$('#prog'),wasProg=pg&&!pg.hidden;const ans=await confirmPairAuto(i,wTxt,[items[i-1],items[i]],[CIR[i-1],CIR[i]],[getP(i-1),getP(i)],[EX[i-1],EX[i]]);if(ans.act==='abort')throw new Error('ABORT');if(ans.act==='manual'){if(wasProg)pg.hidden=true;for(const k of[i-1,i]){const it=items[k];if(it&&it.rawc){it.c=it.rawc;it.rcOut=it.c}}P[i-1]=prep(trimCv(items[i-1].c,TR),{w0:176,col:true,ex:EX[i-1]});P[i]=prep(trimCv(items[i].c,TR),{w0:176,col:true,ex:EX[i]});MAN[i]=MAN[i]||{ov:5,dy:0,s:1,trA:0,trB:0};const ok=await openOverlay(i,MAN[i],null,`<span style="color:#c2410c;font-weight:700">元画像どうしで手動調整してください（調整後「この位置で決定」で全体合成へ進みます）。</span>`);if(wasProg)pg.hidden=false;if(!ok||!MAN[i].pin)throw new Error('ABORT');i--;continue}if(ans.act==='ok'&&ans.H){const Hc=cleanH(ans.H,items[i].c.width,items[i].c.height,true)||ans.H;const mv=MAN[i]=MAN[i]||{ov:5,dy:0,s:1,trA:0,trB:0};mv.H=Hc.slice();mv.pin=true;mv.auto=false;mv.model=ans.model||'similarity';if(ans.pts)mv.pts=ans.pts.map(p=>p.slice());HPAIR[i]=Hc;T.push(mul3(T[i-1],Hc));G.push(G[i-1]);if(ans.pts&&ans.pts.length>=3&&$('#pf').checked){RSP[i]=ans.pts;const pf=makePF(ans.pts,Hc,items[i].c.width);if(pf)PF[i]=pf}prevOv=(items[i-1].c.width-Hc[2]/Hc[8])/items[i-1].c.width;li(`${i}枚目→${i+1}枚目: 正面化＋自動合成の結果を承認して確定しました(重なり約${Math.round(prevOv*100)}%)`);continue}}
 st.textContent=`位置合わせ中 ${i}/${n-1}`;setProg(15+25*((i-1)/Math.max(1,n-1)),`位置合わせ中 (${i}/${n-1})`);await pause();
 const pm=MAN[i];if(pm&&pm.pin){const w0=items[i-1].c.width;let Hm=pm.H||[pm.s||1,0,w0*(1-pm.ov/100),0,pm.s||1,pm.dy,0,0,1],note='';
 if(pm.pts&&pm.pts.length){const f=fitModels(pm.pts.map(p=>[p[0],p[1]]),pm.pts.map(p=>[p[2],p[3]]),pm.s||1,w0,items[i].c.height,!!pm.persp);if(f){Hm=f.H;pm.model=f.model}}
@@ -1564,26 +1573,26 @@ if(MANUAL){const w0=items[i-1].c.width,mv=MAN[i]||{ov:5,dy:0,s:1},Hm=[mv.s||1,0,
 const rel=(mv)=>{const a0=anal(i-1),b0=anal(i),w0=items[i-1].c.width;let s=1,ty=0;if(a0&&b0&&$('#cs').checked){s=Math.min(2,Math.max(.5,a0.D/b0.D));ty=a0.base-s*b0.base}const q=s*(mv.s||1);return[q,0,w0*(1-mv.ov/100),0,q,ty+mv.dy,0,0,1]};
 if(CONCAT){const mv=MAN[i]||{ov:5,dy:0,s:1},Hm=rel(mv);HPAIR[i]=Hm;T.push(mul3(T[i-1],Hm));G.push(G[i-1]);const a0=AN[i-1],b0=AN[i];li(`${i}枚目→${i+1}枚目: 連結(重なり ${mv.ov}% / 丸太の大きさ ${a0&&b0?(a0.D/b0.D).toFixed(2)+'倍':'補正なし'} / 地面の高さをそろえました)`);continue}
 
-const autoRansac=async()=>{try{for(const j of[i-1,i])if(!CIR[j]){await pause();CIR[j]=items[j].c.__S||circlesOf(items[j].c,EX[j])}const SA=CIR[i-1],SB=CIR[i];const r=ransacFit(SA,SB,lo,hi,items[i-1].c.width,items[i-1].c.height);const wide=r&&r.n>=8&&r.wsn>=1.5?r:null;if(wide&&wide.n>=25)return wide;
-const a0=P[i-1][0],b0=P[i][0],w0=items[i-1].c.width,k0=a0.w/w0,cs=searchK(a0,b0,[a0.w*(1-hi),a0.w*(1-lo),1],[-VYT*a0.h,VYT*a0.h,1],SLS,2);let bestG=null;
+const autoRansac=async()=>{try{for(const j of[i-1,i])if(!CIR[j]){await pause();CIR[j]=items[j].c.__S||(items[j].c.__S=circlesOf(items[j].c,EX[j]))}const SA=CIR[i-1],SB=CIR[i];const r=ransacFit(SA,SB,lo,hi,items[i-1].c.width,items[i-1].c.height);const wide=r&&r.n>=8&&r.wsn>=1.5?r:null;if(wide&&wide.n>=25)return wide;
+const a0=getP(i-1)[0],b0=getP(i)[0],w0=items[i-1].c.width,k0=a0.w/w0,cs=searchK(a0,b0,[a0.w*(1-hi),a0.w*(1-lo),1],[-VYT*a0.h,VYT*a0.h,1],SLS,2);let bestG=null;
 const ovs=cs.map(q=>1-q.tx/k0/w0).concat(silCandidates(SA,SB,Math.max(.05,lo),Math.min(.9,hi)).map(c=>c.ov));for(const ov of ovs){const g=ransacFit(SA,SB,Math.max(.05,ov-.12),Math.min(.9,ov+.12),w0,items[i-1].c.height,1.5,2500);if(g&&g.n>=8&&g.wsn>=1.5&&(!bestG||g.ws>bestG.ws))bestG=g}
 const cont=x=>prevOv==null?1:.6+.4*Math.exp(-((x.ov-prevOv)**2)/(2*.25*.25));return[wide,bestG].filter(Boolean).sort((p,q)=>q.ws*cont(q)-p.ws*cont(p))[0]||null}catch(e){return null}};
 {const rs=await autoRansac();if(rs){const Hc=cleanH(rs.H,items[i].c.width,items[i].c.height)||rs.H;HPAIR[i]=Hc;const Tl=mul3(T[i-1],Hc);T.push(Tl);G.push(G[i-1]);const pf=makePF(rs.pts,Hc,items[i].c.width);if(pf)PF[i]=pf;prevOv=rs.ov;RSP[i]=rs.pts;{const mm=MAN[i]=MAN[i]||{ov:5,dy:0,s:1,trA:0,trB:0};if(!mm.pin){mm.pts=rs.pts.map(p=>p.slice());mm.auto=true;mm.model=rs.model}}
 li(`${i}枚目→${i+1}枚目: 木口の対応 ${rs.n}組で位置合わせ(${{similarity:'拡大・回転',scale:'拡大・移動',translate:'移動',affine:'斜め補正',homography:'あおり補正'}[rs.model]||rs.model} / 重なり約${Math.round(rs.ov*100)}%)`);continue}}
 
-const A=P[i-1],B=P[i],a=A[0];
+const A=getP(i-1),B=getP(i),a=A[0],wRatio=items[i-1].c.width/Math.max(1,items[i].c.width),SLS2=SLS.map(s=>s*wRatio);
 const THR=.15;
-let cs0=searchK(a,B[0],[a.w*(1-hi)*kx,a.w*(1-loE)*kx,1],[-VYT*a.h,VYT*a.h,1],SLS,4);
-let b=cs0[0]||{c:-2,tx:0,ty:0,s:1};let c0=b.c;
+let cs0=searchK(a,B[0],[a.w*(1-hi)*kx,a.w*(1-loE)*kx,1],[-VYT*a.h,VYT*a.h,1],SLS2,4);
+let b=cs0[0]||{c:-2,tx:0,ty:0,s:wRatio};let c0=b.c;
 if(b.c<THR){if(window.__inTest)throw new Error('AUTO_FAIL');if(!(MAN[i]&&MAN[i].pin)){MAN[i]=MAN[i]||{ov:5,dy:0,s:1,trA:0,trB:0};st.textContent=`${i}枚目→${i+1}枚目: 自動で合わせられませんでした。重ねて合わせてください。`;const pg=$('#prog'),wasProg=pg&&!pg.hidden;if(wasProg)pg.hidden=true;const ok=await openOverlay(i,MAN[i],null);if(wasProg)pg.hidden=false;if(ok&&MAN[i].pin){i--;continue}throw new Error('ABORT')}const mv=MAN[i]||{ov:5,dy:0,s:1},Hm=rel(mv);HPAIR[i]=Hm;T.push(mul3(T[i-1],Hm));G.push(G[i-1]);li(`${i}枚目→${i+1}枚目: 重なりから位置を決められませんでした(一致度 ${b.c.toFixed(2)})。丸太の大きさと地面の高さをそろえて、重なり ${mv.ov}% で並べました。下の「つなぎ目の設定」で調整できます。`,true);continue}
 await pause();
 let f=A[1].w/a.w,bestSc=-9,bestL=null;
-for(const q of cs0){if(q.c<THR||q.c<c0*.7)continue;const r=search(A[1],B[1],[q.tx*f-6,q.tx*f+6,1],[q.ty*f-6,q.ty*f+6,1],[q.s-.02,q.s-.01,q.s,q.s+.01,q.s+.02],1,true),ovq=(a.w-q.tx/kx)/a.w,sc=r.c+(prevOv!=null?.02*Math.max(0,1-Math.abs(ovq-prevOv)/.25):0);if(sc>bestSc){bestSc=sc;bestL=r}}
+for(const q of cs0){if(q.c<THR||q.c<c0*.7)continue;const r=search(A[1],B[1],[q.tx*f-6,q.tx*f+6,1],[q.ty*f-6,q.ty*f+6,1],[q.s-.02*wRatio,q.s-.01*wRatio,q.s,q.s+.01*wRatio,q.s+.02*wRatio],1,true),ovq=(a.w-q.tx/kx)/a.w,sc=r.c+(prevOv!=null?.02*Math.max(0,1-Math.abs(ovq-prevOv)/.25):0);if(sc>bestSc){bestSc=sc;bestL=r}}
 b=bestL||b;
 const L1=b;f=A[2].w/A[1].w;await pause();
-b=search(A[2],B[2],[L1.tx*f-4,L1.tx*f+4,1],[L1.ty*f-4,L1.ty*f+4,1],[L1.s-.004,L1.s-.002,L1.s,L1.s+.002,L1.s+.004],2,true);
+b=search(A[2],B[2],[L1.tx*f-4,L1.tx*f+4,1],[L1.ty*f-4,L1.ty*f+4,1],[L1.s-.004*wRatio,L1.s-.002*wRatio,L1.s,L1.s+.002*wRatio,L1.s+.004*wRatio],2,true);
 const txF=b.tx+TR*items[i-1].c.width*(1-b.s),Hm=[b.s,0,txF,0,b.s,b.ty,0,0,1],Tn=mul3(T[i-1],Hm),cs_=Tn[0]/Tn[8];
-if(cs_<.7||cs_>1.45||Math.abs(Tn[5])>.35*items[0].c.height){const mv=MAN[i]||{ov:5,dy:0,s:1},Hr=rel(mv);HPAIR[i]=Hr;T.push(mul3(T[i-1],Hr));G.push(G[i-1]);li(`${i}枚目→${i+1}枚目: 自動の位置が大きくずれて(拡大率や縦ずれが累積して)おかしくなるため、採用しませんでした。丸太の大きさと地面の高さをそろえて、重なり ${mv.ov}% で並べました。`,true);continue}
+if(cs_<.25||cs_>4.0||Math.abs(Tn[5])>.35*items[0].c.height){const mv=MAN[i]||{ov:5,dy:0,s:1},Hr=rel(mv);HPAIR[i]=Hr;T.push(mul3(T[i-1],Hr));G.push(G[i-1]);li(`${i}枚目→${i+1}枚目: 自動の位置が大きくずれて(拡大率や縦ずれが累積して)おかしくなるため、採用しませんでした。丸太の大きさと地面の高さをそろえて、重なり ${mv.ov}% で並べました。`,true);continue}
 HPAIR[i]=Hm;T.push(Tn);if(c0>=.25)prevOv=(items[i-1].c.width-txF)/items[i-1].c.width;
 G.push(G[i-1]*gain(A[1],B[1],L1.tx,L1.ty,L1.s));
 const ov=Math.round(100*(items[i-1].c.width-txF)/items[i-1].c.width),dy=Math.round(b.ty);
